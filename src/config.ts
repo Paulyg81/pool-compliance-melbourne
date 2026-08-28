@@ -136,4 +136,12 @@ export const SUBURBS: SuburbRef[] = [
   { slug: "tarneit", name: "Tarneit" },
   { slug: "werribee", name: "Werribee" },
   { slug: "essendon", name: "Essendon" },
+  { slug: "mornington", name: "Mornington" },
+  { slug: "rowville", name: "Rowville" },
+  { slug: "ringwood", name: "Ringwood" },
+  { slug: "greensborough", name: "Greensborough" },
+  { slug: "sunbury", name: "Sunbury" },
+  { slug: "pakenham", name: "Pakenham" },
+  { slug: "croydon", name: "Croydon" },
+  { slug: "keilor", name: "Keilor" },
 ];
