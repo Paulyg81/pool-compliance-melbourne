@@ -10,7 +10,7 @@ duplicates a topic and always has a clear next batch to pull from.
 any newly-thought-of topic ideas to the bottom of the queue to keep it from running dry,
 then commit, build, and deploy.
 
-## Published (22)
+## Published (18)
 
 - form-23-certificate-guide — 2025-02-10
 - what-fails-pool-inspection — 2025-02-17
