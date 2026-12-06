@@ -9,8 +9,8 @@ export const OPERATOR_NAME = "CertCycle";
 export const PHONE_NUMBER = "1300 765 432";
 export const PHONE_NUMBER_TEL = "1300765432";
 
-// Placeholder — replace with the live form-processing endpoint before launch.
-export const FORM_WEBHOOK_URL = "https://forms.certcycle.com.au/api/submit/pool-compliance-melbourne";
+// GHL inbound webhook (workflow "PCM - Website Quote Form").
+export const FORM_WEBHOOK_URL = "https://services.leadconnectorhq.com/hooks/ktQAr7OlkQWpht4OZtYn/webhook-trigger/489b487e-e19d-4043-ae2d-ea5b2f695cc5";
 
 export const PRICE = "$240";
 export const PRICE_RAW = 240;
