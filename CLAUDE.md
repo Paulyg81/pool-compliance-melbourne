@@ -10,13 +10,13 @@ Static marketing and SEO site for poolcompliancemelbourne.com.au.
 
 ## Deploy
 
-- Cloudflare Pages git integration on `main`. **Pushing to `main` is the deploy.** No deploy command or Cloudflare credential is needed; `wrangler.toml` is not part of the deploy.
+- Cloudflare Pages git integration on `main` (preview at pool-compliance-melbourne.pages.dev). **Pushing to `main` is the deploy.** No deploy command or Cloudflare credential is needed; `wrangler.toml` is not part of the deploy.
 - Nothing is reviewed by a person before it goes live. Always build and verify before pushing. Never force-push. If a push fails, stop and report it.
 
 ## Source of truth
 
 - `src/config.ts` holds all business facts: phone, email, price, guarantee terms, ABN, form webhook, `SERVICES`, `SUBURBS`. Pages and guides should use these constants, not hard-coded values.
-- Placeholders still in `config.ts`: `ABN` and `FORM_WEBHOOK_URL`. Never invent replacements.
+- `FORM_WEBHOOK_URL` is a GHL inbound webhook (workflow "PCM - Website Quote Form"). `ABN` is still a placeholder. Never invent replacements.
 
 ## Content
 
