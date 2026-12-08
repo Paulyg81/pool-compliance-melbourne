@@ -3,7 +3,7 @@ import PhoneIcon from "../icons/PhoneIcon.astro";
 import MenuIcon from "../icons/MenuIcon.astro";
 import CloseIcon from "../icons/CloseIcon.astro";
 import ChevronDownIcon from "../icons/ChevronDownIcon.astro";
-import { PHONE_NUMBER, PHONE_NUMBER_TEL, SERVICES } from "../config";
+import { PHONE_NUMBER, PHONE_NUMBER_TEL, SERVICES, SHOW_PHONE } from "../config";
 ---
 <header class="sticky top-0 z-40 bg-navy-950 text-white">
   <div class="mx-auto max-w-6xl px-4">
@@ -35,10 +35,12 @@ import { PHONE_NUMBER, PHONE_NUMBER_TEL, SERVICES } from "../config";
       </nav>
 
       <div class="hidden lg:flex items-center gap-5">
-        <a href={`tel:${PHONE_NUMBER_TEL}`} class="flex items-center gap-2 font-bold text-accent-400 hover:text-accent-300 transition-colors">
-          <PhoneIcon class="w-5 h-5" />
-          {PHONE_NUMBER}
-        </a>
+        {SHOW_PHONE && (
+          <a href={`tel:${PHONE_NUMBER_TEL}`} class="flex items-center gap-2 font-bold text-accent-400 hover:text-accent-300 transition-colors">
+            <PhoneIcon class="w-5 h-5" />
+            {PHONE_NUMBER}
+          </a>
+        )}
         <a href="/contact/#quote-form" class="rounded-lg bg-accent-500 hover:bg-accent-600 text-white font-bold px-4 py-2.5 transition-colors">
           Get a quote
         </a>
@@ -70,9 +72,15 @@ import { PHONE_NUMBER, PHONE_NUMBER_TEL, SERVICES } from "../config";
       <a href="/pricing/" class="rounded-lg px-3 py-2.5 hover:bg-navy-800">Pricing</a>
       <a href="/about/" class="rounded-lg px-3 py-2.5 hover:bg-navy-800">About</a>
       <a href="/contact/" class="rounded-lg px-3 py-2.5 hover:bg-navy-800">Contact</a>
-      <a href={`tel:${PHONE_NUMBER_TEL}`} class="mt-3 flex items-center justify-center gap-2 rounded-lg bg-accent-500 text-white font-bold px-4 py-3">
-        <PhoneIcon class="w-5 h-5" /> Call {PHONE_NUMBER}
-      </a>
+      {SHOW_PHONE ? (
+        <a href={`tel:${PHONE_NUMBER_TEL}`} class="mt-3 flex items-center justify-center gap-2 rounded-lg bg-accent-500 text-white font-bold px-4 py-3">
+          <PhoneIcon class="w-5 h-5" /> Call {PHONE_NUMBER}
+        </a>
+      ) : (
+        <a href="/contact/#quote-form" class="mt-3 flex items-center justify-center gap-2 rounded-lg bg-accent-500 text-white font-bold px-4 py-3">
+          Get a free quote
+        </a>
+      )}
     </nav>
   </div>
 </header>

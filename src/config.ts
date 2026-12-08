@@ -1,11 +1,13 @@
 // Central configuration for PoolComplianceMelbourne.com.au
-// Update PHONE_NUMBER and FORM_WEBHOOK_URL with live values before going to production.
+// Phone and email are hidden site-wide (SHOW_PHONE / SHOW_EMAIL) until they are live.
+// The quote form is the only contact channel for now.
 
 export const SITE_URL = "https://poolcompliancemelbourne.com.au";
 export const SITE_NAME = "Pool Compliance Melbourne";
 export const OPERATOR_NAME = "CertCycle";
 
-// Placeholder — replace with the live booking line before launch.
+// Hidden on the site while false: every "Call" button points to the quote form instead.
+export const SHOW_PHONE = false;
 export const PHONE_NUMBER = "1300 765 432";
 export const PHONE_NUMBER_TEL = "1300765432";
 
@@ -23,6 +25,8 @@ export const DISCLOSURE =
 export const BUSINESS_HOURS = "Mon–Sat, 7am–6pm";
 export const SCHEDULING_WINDOW = "48 hours";
 
+// Hidden while false: the domain has no mail server yet, so this address cannot receive email.
+export const SHOW_EMAIL = false;
 export const EMAIL = "bookings@poolcompliancemelbourne.com.au";
 
 export const ABN = "00 000 000 000"; // Placeholder — replace with registered ABN.

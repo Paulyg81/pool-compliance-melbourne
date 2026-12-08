@@ -7,7 +7,7 @@ import CheckIcon from "../icons/CheckIcon.astro";
 import ClockIcon from "../icons/ClockIcon.astro";
 import ShieldIcon from "../icons/ShieldIcon.astro";
 import PhoneIcon from "../icons/PhoneIcon.astro";
-import { PHONE_NUMBER, PHONE_NUMBER_TEL, SERVICES, SUBURBS, PRICING_NOTE } from "../config";
+import { PHONE_NUMBER, PHONE_NUMBER_TEL, SERVICES, SUBURBS, PRICING_NOTE, SHOW_PHONE } from "../config";
 
 const faqs = [
   {
@@ -84,15 +84,19 @@ const faqs = [
           Get connected with an independent, BPC-registered inspector for your pool or spa barrier. Free, no-obligation quote, with a Form 23 Certificate of Barrier Compliance issued on the spot if you pass.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 mb-8">
-          <a
-            href={`tel:${PHONE_NUMBER_TEL}`}
-            class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent-500 hover:bg-accent-600 text-white font-bold px-6 py-3.5 transition-colors"
-          >
-            <PhoneIcon class="w-5 h-5" /> Call {PHONE_NUMBER}
-          </a>
+          {SHOW_PHONE && (
+            <a
+              href={`tel:${PHONE_NUMBER_TEL}`}
+              class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent-500 hover:bg-accent-600 text-white font-bold px-6 py-3.5 transition-colors"
+            >
+              <PhoneIcon class="w-5 h-5" /> Call {PHONE_NUMBER}
+            </a>
+          )}
           <a
             href="#quote-form"
-            class="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-white/30 hover:border-white/60 text-white font-bold px-6 py-3.5 transition-colors"
+            class={SHOW_PHONE
+              ? "inline-flex items-center justify-center gap-2 rounded-lg border-2 border-white/30 hover:border-white/60 text-white font-bold px-6 py-3.5 transition-colors"
+              : "inline-flex items-center justify-center gap-2 rounded-lg bg-accent-500 hover:bg-accent-600 text-white font-bold px-6 py-3.5 transition-colors"}
           >
             Request a quote
           </a>

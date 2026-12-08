@@ -3,6 +3,7 @@ import {
   SITE_URL,
   OPERATOR_NAME,
   PHONE_NUMBER_TEL,
+  SHOW_PHONE,
   SUBURBS,
 } from "../config";
 import type { Service } from "../config";
@@ -15,7 +16,7 @@ export function localBusinessSchema() {
     name: SITE_NAME,
     alternateName: OPERATOR_NAME,
     url: SITE_URL,
-    telephone: `+61${PHONE_NUMBER_TEL.replace(/^0/, "")}`,
+    ...(SHOW_PHONE ? { telephone: `+61${PHONE_NUMBER_TEL.replace(/^0/, "")}` } : {}),
     address: {
       "@type": "PostalAddress",
       addressRegion: "VIC",
@@ -38,7 +39,7 @@ export function serviceSchema(service: Service, url: string) {
     provider: {
       "@type": "LocalBusiness",
       name: SITE_NAME,
-      telephone: `+61${PHONE_NUMBER_TEL.replace(/^0/, "")}`,
+      ...(SHOW_PHONE ? { telephone: `+61${PHONE_NUMBER_TEL.replace(/^0/, "")}` } : {}),
     },
     areaServed: {
       "@type": "State",

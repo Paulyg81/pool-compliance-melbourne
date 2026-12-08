@@ -5,7 +5,8 @@ import QuoteForm from "../components/QuoteForm.astro";
 import PhoneIcon from "../icons/PhoneIcon.astro";
 import MailIcon from "../icons/MailIcon.astro";
 import ClockIcon from "../icons/ClockIcon.astro";
-import { PHONE_NUMBER, PHONE_NUMBER_TEL, EMAIL, BUSINESS_HOURS } from "../config";
+import { PHONE_NUMBER, PHONE_NUMBER_TEL, EMAIL, BUSINESS_HOURS, SHOW_PHONE, SHOW_EMAIL } from "../config";
+import CheckIcon from "../icons/CheckIcon.astro";
 ---
 <Layout
   title="Contact Pool Compliance Melbourne | Request a Quote"
@@ -22,27 +23,42 @@ import { PHONE_NUMBER, PHONE_NUMBER_TEL, EMAIL, BUSINESS_HOURS } from "../config
 
     <div class="grid lg:grid-cols-5 gap-10">
       <div class="lg:col-span-2 space-y-6">
+        {SHOW_PHONE && (
+          <div class="rounded-xl border border-navy-100 p-6">
+            <PhoneIcon class="w-6 h-6 text-accent-500 mb-3" />
+            <p class="font-bold text-navy-900 mb-1">Call us</p>
+            <a href={`tel:${PHONE_NUMBER_TEL}`} class="text-xl font-bold text-accent-600 hover:text-accent-700">{PHONE_NUMBER}</a>
+            <p class="text-sm text-navy-500 mt-2">Please note: calls may be recorded for training and quality purposes.</p>
+          </div>
+        )}
+        {SHOW_EMAIL && (
+          <div class="rounded-xl border border-navy-100 p-6">
+            <MailIcon class="w-6 h-6 text-accent-500 mb-3" />
+            <p class="font-bold text-navy-900 mb-1">Email us</p>
+            <a href={`mailto:${EMAIL}`} class="text-accent-600 hover:text-accent-700 font-medium">{EMAIL}</a>
+          </div>
+        )}
+        {SHOW_PHONE && (
+          <div class="rounded-xl border border-navy-100 p-6">
+            <ClockIcon class="w-6 h-6 text-accent-500 mb-3" />
+            <p class="font-bold text-navy-900 mb-1">Hours</p>
+            <p class="text-navy-600">{BUSINESS_HOURS}</p>
+          </div>
+        )}
         <div class="rounded-xl border border-navy-100 p-6">
-          <PhoneIcon class="w-6 h-6 text-accent-500 mb-3" />
-          <p class="font-bold text-navy-900 mb-1">Call us</p>
-          <a href={`tel:${PHONE_NUMBER_TEL}`} class="text-xl font-bold text-accent-600 hover:text-accent-700">{PHONE_NUMBER}</a>
-          <p class="text-sm text-navy-500 mt-2">Please note: calls may be recorded for training and quality purposes.</p>
-        </div>
-        <div class="rounded-xl border border-navy-100 p-6">
-          <MailIcon class="w-6 h-6 text-accent-500 mb-3" />
-          <p class="font-bold text-navy-900 mb-1">Email us</p>
-          <a href={`mailto:${EMAIL}`} class="text-accent-600 hover:text-accent-700 font-medium">{EMAIL}</a>
-        </div>
-        <div class="rounded-xl border border-navy-100 p-6">
-          <ClockIcon class="w-6 h-6 text-accent-500 mb-3" />
-          <p class="font-bold text-navy-900 mb-1">Hours</p>
-          <p class="text-navy-600">{BUSINESS_HOURS}</p>
+          <p class="font-bold text-navy-900 mb-3">How it works</p>
+          <ul class="space-y-3 text-navy-700">
+            <li class="flex items-start gap-2"><CheckIcon class="w-5 h-5 text-accent-600 shrink-0 mt-0.5" /> Send your details using the form.</li>
+            <li class="flex items-start gap-2"><CheckIcon class="w-5 h-5 text-accent-600 shrink-0 mt-0.5" /> We connect you with an independent, BPC-registered inspector who covers your suburb.</li>
+            <li class="flex items-start gap-2"><CheckIcon class="w-5 h-5 text-accent-600 shrink-0 mt-0.5" /> Your inspector contacts you to confirm pricing and a time.</li>
+            <li class="flex items-start gap-2"><CheckIcon class="w-5 h-5 text-accent-600 shrink-0 mt-0.5" /> Form 23 issued on the spot if your barrier passes.</li>
+          </ul>
         </div>
       </div>
 
       <div class="lg:col-span-3">
         <div id="quote-form">
-          <QuoteForm heading="Send your details" subtext="Tell us about your pool or spa and we'll call you back to confirm a time." />
+          <QuoteForm heading="Send your details" subtext="Tell us about your pool or spa and we'll connect you with a local inspector." />
         </div>
       </div>
     </div>
