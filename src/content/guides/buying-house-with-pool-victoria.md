@@ -4,6 +4,7 @@ h1: "Buying a House With a Pool in Victoria: What to Check First"
 metaTitle: "Buying a House With a Pool in Victoria | Guide"
 metaDescription: "Buying a property with a pool or spa in Victoria? Here's what to check on the Form 23, registration, and the four-year cycle before you sign."
 publishDate: 2025-03-31
+updatedDate: 2026-12-08
 relatedServices: ["pre-sale-pool-inspection", "form-23-certificate"]
 ---
 
@@ -61,4 +62,4 @@ If you'd rather start your ownership with a clean, current certificate regardles
 
 **Does a recent Form 23 mean I don't need to think about this again for four years?** Broadly yes, provided nothing about the barrier changes in the meantime. If you renovate, landscape, or add decking near the pool, it's worth getting it checked regardless of how much time is left on the existing certificate.
 
-**Is the cost of a pool inspection something I can negotiate into the purchase price?** That's a commercial negotiation between you and the vendor, but knowing the compliance status — and the approximately $240 cost of resolving it — gives you a concrete figure to work with if you do want to raise it.
+**Is the cost of a pool inspection something I can negotiate into the purchase price?** That's a commercial negotiation between you and the vendor, but knowing the compliance status — and getting a quote for the inspection and any repairs — gives you concrete figures to work with if you do want to raise it.

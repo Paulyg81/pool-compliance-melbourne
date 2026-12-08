@@ -5,7 +5,7 @@ council: "Manningham City Council"
 councilRegisterName: "Manningham Pool and Spa Register"
 postcode: "3106"
 metaTitle: "Pool Inspections Templestowe | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Templestowe. $240 flat, Form 23 on pass, one free re-inspection included. Book within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Templestowe. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Templestowe's semi-rural character sets it apart from most of Melbourne's middle-ring suburbs. Larger lots, longer driveways and pools set well back from the house are all common here, and that layout brings a specific compliance challenge: longer fence runs mean more gates, more boundary sections, and more vegetation to check along the way. A pool barrier on a Templestowe block might run past a garden shed, alongside a driveway, or through an established orchard-style garden, and each of those sections needs to independently meet the same standard as a straightforward suburban paling fence.
@@ -22,9 +22,9 @@ All pools and spas in Templestowe are registered on the Manningham Pool and Spa 
 
 The most common issue in Templestowe is a secondary gate — one that isn't the main entry point to the pool area — that either doesn't self-close or has been propped open for convenience, particularly on properties where the pool sits well away from the house and multiple boundary sections come into play. Overgrown garden beds and established trees encroaching on the non-climbable zone along longer fence runs are the other recurring issue. Around one in three Melbourne barriers fail on the first inspection, and Templestowe's larger, more complex boundary layouts put it toward the higher end of that figure.
 
-## Booking your inspection in Templestowe
+## Getting an inspection in Templestowe
 
-The fee is $240 flat, and if your barrier doesn't pass initially, your first re-inspection once issues are fixed is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector carries out the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Manningham City Council, and we send reminders covering both that deadline and your four-year renewal. Templestowe bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Templestowe, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Manningham City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Templestowe
 

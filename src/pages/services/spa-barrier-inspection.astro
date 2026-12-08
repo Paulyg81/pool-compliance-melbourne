@@ -5,7 +5,7 @@ import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
 import CTA from "../../components/CTA.astro";
 import { serviceSchema } from "../../lib/schema";
-import { SITE_URL, PRICE, SUBURBS, SERVICES, GUARANTEE_FULL } from "../../config";
+import { SITE_URL, SUBURBS, SERVICES, PRICING_NOTE } from "../../config";
 
 const service = SERVICES.find((s) => s.slug === "spa-barrier-inspection")!;
 const url = `${SITE_URL}/services/${service.slug}/`;
@@ -87,8 +87,8 @@ const faqs = [
     </div>
 
     <CTA
-      heading={`Book your spa barrier inspection — ${PRICE} flat`}
-      subtext="Same flat fee and re-inspection guarantee as a full pool inspection."
+      heading="Get connected with a spa barrier inspector"
+      subtext="Independent, BPC-registered inspector, Form 23 on the spot if you pass. Free, no-obligation quote."
     />
 
     <div class="prose-content max-w-3xl">
@@ -102,8 +102,7 @@ const faqs = [
 
       <h2>Pricing</h2>
       <p>
-        Spa barrier inspections are charged at the same {PRICE} flat fee as a standard pool inspection, including
-        your Form 23 on a pass. {GUARANTEE_FULL} See our full <a href="/pricing/">pricing breakdown</a> for details.
+        {PRICING_NOTE} See our <a href="/pricing/">pricing page</a> for what affects the cost.
       </p>
 
       <h2>Related guides</h2>
@@ -114,7 +113,7 @@ const faqs = [
       </ul>
 
       <h2>Available across Melbourne</h2>
-      <p>We inspect spa barriers across the metro area, including:</p>
+      <p>We connect owners with spa barrier inspectors across the metro area, including:</p>
       <ul class="columns-2 sm:columns-3">
         {linkedSuburbs.map((s) => (
           <li><a href={`/locations/${s.slug}/`}>Spa inspections {s.name}</a></li>

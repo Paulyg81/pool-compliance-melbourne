@@ -5,7 +5,7 @@ import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
 import CTA from "../../components/CTA.astro";
 import { serviceSchema } from "../../lib/schema";
-import { SITE_URL, PRICE, SUBURBS, SERVICES, GUARANTEE_SHORT } from "../../config";
+import { SITE_URL, SUBURBS, SERVICES, PRICING_NOTE } from "../../config";
 
 const service = SERVICES.find((s) => s.slug === "form-23-certificate")!;
 const url = `${SITE_URL}/services/${service.slug}/`;
@@ -85,8 +85,8 @@ const faqs = [
     </div>
 
     <CTA
-      heading={`Get your Form 23 sorted — ${PRICE} flat`}
-      subtext="Includes the inspection and certificate issue on the day if your barrier passes."
+      heading="Get your Form 23 sorted"
+      subtext="We connect you with a BPC-registered inspector who issues your Form 23 on the day if your barrier passes. Free, no-obligation quote."
     />
 
     <div class="prose-content max-w-3xl">
@@ -95,7 +95,7 @@ const faqs = [
         Once your Form 23 is issued, you have 30 days to lodge it with your local council. This isn't paperwork you
         can leave sitting in a drawer — council relies on the lodged certificate to confirm your property's ongoing
         compliance status. Missing this window can trigger follow-up correspondence, and in some cases penalties, so
-        we track this deadline for every booking and send a reminder well before it's due.
+        we track this deadline for every enquiry and send a reminder well before it's due.
       </p>
 
       <h2>The four-year renewal cycle</h2>
@@ -108,9 +108,8 @@ const faqs = [
 
       <h2>Pricing</h2>
       <p>
-        Our {PRICE} flat fee includes the inspection and your Form 23 Certificate of Barrier Compliance if your
-        barrier passes. {GUARANTEE_SHORT}. See the full <a href="/pricing/">pricing
-        breakdown</a> for what's included and what other providers sometimes charge as extras.
+        {PRICING_NOTE} See our <a href="/pricing/">pricing page</a> for what affects the cost and what to ask your
+        inspector.
       </p>
 
       <h2>Related guides</h2>

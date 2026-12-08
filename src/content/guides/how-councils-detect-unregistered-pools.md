@@ -4,6 +4,7 @@ h1: "How Victorian Councils Find Unregistered Pools"
 metaTitle: "How Councils Detect Unregistered Pools | Victoria"
 metaDescription: "Victorian councils actively cross-check aerial imagery and records to find unregistered pools and spas. How the process works, and what to do if it's you."
 publishDate: 2025-04-28
+updatedDate: 2026-12-08
 relatedServices: ["pool-barrier-inspection", "form-23-certificate"]
 ---
 
@@ -58,7 +59,7 @@ Yes — enforcement intensity and methodology aren't uniform across Victoria's c
 
 ## The cost of waiting versus acting now
 
-It's worth being direct about the trade-off. Registering and booking an inspection proactively costs the same as it would if prompted by a council letter — there's no proactive discount, and there's no penalty for having gone unregistered up to that point, provided you act once you're aware. What changes is the pressure and timeline: acting on your own schedule versus responding to a compliance notice with an implied deadline. Given the cost of an inspection is a flat $240 either way, there's little practical reason to wait for the letter rather than getting ahead of it.
+It's worth being direct about the trade-off. Registering and booking an inspection proactively costs the same as it would if prompted by a council letter — there's no proactive discount, and there's no penalty for having gone unregistered up to that point, provided you act once you're aware. What changes is the pressure and timeline: acting on your own schedule versus responding to a compliance notice with an implied deadline. Given the inspection costs the same either way, there's little practical reason to wait for the letter rather than getting ahead of it.
 
 ## Frequently asked questions
 

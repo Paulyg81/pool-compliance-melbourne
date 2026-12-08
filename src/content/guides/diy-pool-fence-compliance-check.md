@@ -4,6 +4,7 @@ h1: "DIY Pool Fence Compliance Check: A Full Walkthrough Before You Book"
 metaTitle: "DIY Pool Fence Compliance Check | Guide"
 metaDescription: "A step-by-step at-home checklist to walk your own pool barrier before booking an inspection — what to measure, test and clear, section by section."
 publishDate: 2026-11-22
+updatedDate: 2026-12-08
 relatedServices: ["pool-barrier-inspection", "what-fails-pool-inspection"]
 ---
 
@@ -91,6 +92,6 @@ Most of what a DIY check turns up — items in the non-climbable zone, a gate th
 
 **How often should I do a DIY check like this?** It's worth doing before every scheduled four-year re-inspection, and also after any renovation, landscaping, or gardening work that touches the area near your pool barrier.
 
-**I found an issue I'm not sure how to fix — should I still book the inspection?** Yes — booking the inspection is still the right next step regardless. If the issue causes a fail, your first re-inspection within 60 days is included free once it's fixed, so there's limited downside to proceeding.
+**I found an issue I'm not sure how to fix — should I still book the inspection?** Yes — booking the inspection is still the right next step regardless. If the issue causes a fail, you'll get a clear list of what to fix before a re-inspection, and your inspector can often tell you exactly what's needed. Ask about re-inspection costs when you get your quote.
 
 **Can I do this check on a rental property I manage rather than live in?** Yes, the same checklist applies regardless of whether you're the owner-occupier or managing a rental on behalf of a landlord — the barrier standard doesn't distinguish based on who's walking the fence line.

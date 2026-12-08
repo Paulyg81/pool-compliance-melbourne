@@ -1,7 +1,7 @@
 ---
 import PhoneIcon from "../icons/PhoneIcon.astro";
 import MailIcon from "../icons/MailIcon.astro";
-import { PHONE_NUMBER, PHONE_NUMBER_TEL, EMAIL, SITE_NAME, OPERATOR_NAME, ABN, SERVICES, SUBURBS } from "../config";
+import { PHONE_NUMBER, PHONE_NUMBER_TEL, EMAIL, SITE_NAME, OPERATOR_NAME, ABN, SERVICES, SUBURBS, DISCLOSURE } from "../config";
 
 const year = new Date().getFullYear();
 ---
@@ -10,8 +10,7 @@ const year = new Date().getFullYear();
     <div class="col-span-2 lg:col-span-2">
       <p class="text-white font-bold text-lg mb-3">{SITE_NAME}</p>
       <p class="text-sm leading-relaxed mb-4 max-w-sm">
-        {SITE_NAME} is a booking service operated by {OPERATOR_NAME}. All inspections are performed by
-        independent, BPC-registered pool safety inspectors.
+        {DISCLOSURE} {SITE_NAME} is operated by {OPERATOR_NAME}.
       </p>
       <a href={`tel:${PHONE_NUMBER_TEL}`} class="flex items-center gap-2 text-accent-400 font-semibold mb-2 hover:text-accent-300">
         <PhoneIcon class="w-4 h-4" /> {PHONE_NUMBER}

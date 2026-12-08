@@ -4,6 +4,7 @@ h1: "Portable and Inflatable Spa Compliance in Victoria"
 metaTitle: "Portable Spa Compliance Victoria | Rules Explained"
 metaDescription: "Portable and inflatable spas over 300mm deep need a compliant barrier in Victoria, same as a pool. What owners of temporary spas need to know."
 publishDate: 2025-05-05
+updatedDate: 2026-12-08
 relatedServices: ["spa-barrier-inspection", "form-23-certificate"]
 ---
 
@@ -44,7 +45,7 @@ Some owners assume that because a portable spa can simply be drained and packed 
 
 ## Booking a portable spa inspection
 
-The inspection process for a portable or inflatable spa mirrors a standard pool or spa assessment: an independent, BPC-registered inspector checks the barrier — whether that's the spa's own structure or a separate fence — against the full standard, and issues a Form 23 Certificate of Barrier Compliance if it passes. The fee is the same flat rate as any standard inspection, and the same four-year re-certification cycle applies from the date of issue.
+The inspection process for a portable or inflatable spa mirrors a standard pool or spa assessment: an independent, BPC-registered inspector checks the barrier — whether that's the spa's own structure or a separate fence — against the full standard, and issues a Form 23 Certificate of Barrier Compliance if it passes. Your inspector quotes you directly, and the same four-year re-certification cycle applies from the date of issue.
 
 ## Choosing a barrier solution for a portable spa
 

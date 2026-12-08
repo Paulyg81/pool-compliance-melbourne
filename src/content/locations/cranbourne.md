@@ -5,7 +5,7 @@ council: "City of Casey"
 councilRegisterName: "Casey Swimming Pool and Spa Register"
 postcode: "3977"
 metaTitle: "Pool Inspections Cranbourne | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Cranbourne. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Cranbourne. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Cranbourne's rapid residential growth over the past decade means a large proportion of the pools we inspect here were installed alongside a new home build, often as part of a broader landscaping package finished shortly after handover. That timing creates a specific pattern we see repeatedly: a builder or developer installs temporary fencing to secure the site during construction, and once the home is complete and the family has moved in, that temporary fencing is never formally upgraded to a permanent, standard-compliant barrier. It's an easy step to miss, particularly when the rest of the landscaping looks finished and the pool is already in use.
@@ -22,9 +22,9 @@ Cranbourne pools and spas are registered on the Casey Swimming Pool and Spa Regi
 
 The dominant issue in Cranbourne is exactly the pattern described above: builder-grade or temporary fencing still in place well after a home is complete and occupied. We also see newly turfed and landscaped yards where a garden bed or low retaining edge has been built directly against the barrier, encroaching on the required clearance zone. Around one in three barriers fail their first inspection across Melbourne, and in Cranbourne, incomplete transitions from temporary to permanent fencing are consistently the leading cause.
 
-## Booking your inspection in Cranbourne
+## Getting an inspection in Cranbourne
 
-The fee is $240 flat, and if your barrier doesn't pass initially, your first re-inspection once a permanent barrier is installed is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with the City of Casey, and we send reminders covering that deadline and your four-year renewal. Cranbourne bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Cranbourne, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with City of Casey, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Cranbourne
 

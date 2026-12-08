@@ -5,7 +5,7 @@ council: "Banyule City Council"
 councilRegisterName: "Banyule Pool and Spa Register"
 postcode: "3088"
 metaTitle: "Pool Inspections Greensborough | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Greensborough. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Greensborough. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Greensborough's leafy, bushland-adjacent streets — particularly the pockets closer to Plenty Gorge and the Plenty River — give it a distinctly green character among Melbourne's northern suburbs, and that character shapes the pool inspections we carry out here. Established brick veneer homes on generous 1960s to 1980s blocks are common, often with mature gardens that have had decades to grow up around an existing pool barrier. It's a suburb where natural growth, more than any single deliberate change, tends to be what pushes a previously compliant barrier out of compliance over time.
@@ -22,9 +22,9 @@ Every pool and spa in Greensborough needs to be listed on the Banyule Pool and S
 
 The clearest pattern here is vegetation-related non-compliance — mature gardens with hedging, shrubs or trees that have grown into or over the barrier line, along with root growth that can gradually shift fence posts out of alignment on established properties. We also see ageing gate hardware on original installations that hasn't been adjusted in many years. Around one in three Melbourne barriers fail their first inspection, and in Greensborough, gradual garden encroachment is consistently the leading factor.
 
-## Booking your inspection in Greensborough
+## Getting an inspection in Greensborough
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Banyule City Council, and we send reminders for that deadline and your four-year renewal. Greensborough bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Greensborough, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Banyule City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Bushfire-fringe considerations near Plenty Gorge
 

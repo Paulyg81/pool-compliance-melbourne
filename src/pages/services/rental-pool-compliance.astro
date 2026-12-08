@@ -5,7 +5,7 @@ import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
 import CTA from "../../components/CTA.astro";
 import { serviceSchema } from "../../lib/schema";
-import { SITE_URL, PRICE, SUBURBS, SERVICES, GUARANTEE_FULL } from "../../config";
+import { SITE_URL, SUBURBS, SERVICES, PRICING_NOTE } from "../../config";
 
 const service = SERVICES.find((s) => s.slug === "rental-pool-compliance")!;
 const url = `${SITE_URL}/services/${service.slug}/`;
@@ -40,9 +40,9 @@ const faqs = [
       "It's a common and easily fixed issue — usually just relocating the item away from the non-climbable zone. As the owner, arranging that fix is your responsibility, though it's often a quick conversation with the tenant or property manager.",
   },
   {
-    question: "Do you offer bulk booking across a rental portfolio?",
+    question: "Can you help across a rental portfolio?",
     answer:
-      "Yes — get in touch and we can help coordinate scheduling across multiple properties, with each still charged at our standard flat fee per property.",
+      "Yes. Get in touch and we'll connect you with an inspector who can quote across multiple properties. Pricing is agreed directly with the inspector.",
   },
 ];
 ---
@@ -85,7 +85,7 @@ const faqs = [
     </div>
 
     <CTA
-      heading={`Keep your rental compliant — ${PRICE} flat`}
+      heading="Keep your rental compliant"
       subtext="We track your four-year renewal automatically so nothing slips between lease cycles."
     />
 
@@ -109,9 +109,8 @@ const faqs = [
 
       <h2>Pricing</h2>
       <p>
-        Rental pool compliance inspections are charged at the same {PRICE} flat fee as any standard inspection.
-        {GUARANTEE_FULL} See our <a href="/pricing/">pricing page</a> for full details, and get in touch about
-        coordinating multiple properties across a portfolio.
+        {PRICING_NOTE} See our <a href="/pricing/">pricing page</a> for what affects the cost, and get in touch
+        about multiple properties across a portfolio.
       </p>
 
       <h2>Related guides</h2>
@@ -122,7 +121,7 @@ const faqs = [
       </ul>
 
       <h2>Available across Melbourne</h2>
-      <p>We inspect rental properties across the metro area, including:</p>
+      <p>We connect landlords with inspectors across the metro area, including:</p>
       <ul class="columns-2 sm:columns-3">
         {linkedSuburbs.map((s) => (
           <li><a href={`/locations/${s.slug}/`}>Rental pool compliance {s.name}</a></li>

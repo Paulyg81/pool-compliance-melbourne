@@ -5,7 +5,7 @@ council: "Wyndham City Council"
 councilRegisterName: "Wyndham Pool and Spa Register"
 postcode: "3029"
 metaTitle: "Pool Inspections Tarneit | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Tarneit. $240 flat, Form 23 issued on pass, one free re-inspection included. Book within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Tarneit. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Tarneit's newer estates have brought a wave of compact plunge pools and spa installations to smaller blocks, a pattern common across Melbourne's western growth corridor. With less backyard space to work with than in older, larger-lot suburbs, pools here are often built close to side and rear boundaries, which puts side-yard access gates and shared boundary fencing squarely at the centre of most compliance questions. A barrier that shares a fence line with a neighbouring property needs the same full inspection as one that stands entirely on its own — height, gaps and non-climbable zone all still apply, regardless of who owns the fence on the other side.
@@ -22,9 +22,9 @@ Tarneit pools and spas — including compact plunge pools and portable spas — 
 
 The leading issue in Tarneit is side-yard access gates that have been propped open or had their self-closing mechanism disabled for everyday convenience, since these gates often double as general access routes rather than being used solely for the pool. We also see compact plunge pools where outdoor furniture or storage, positioned out of necessity on a smaller block, ends up within the non-climbable zone simply because there's limited alternative space. Around one in three Melbourne barriers fail their first inspection, and in Tarneit, dual-purpose access gates are consistently the most common cause.
 
-## Booking your inspection in Tarneit
+## Getting an inspection in Tarneit
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Wyndham City Council, and we send reminders for that deadline and your four-year renewal. Tarneit bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Tarneit, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Wyndham City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Tarneit
 

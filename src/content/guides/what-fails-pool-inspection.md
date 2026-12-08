@@ -4,6 +4,7 @@ h1: "What Fails a Pool Inspection in Victoria (And How to Fix It)"
 metaTitle: "What Fails a Pool Inspection Victoria | Common Issues"
 metaDescription: "About 1 in 3 pool barriers fail their first Victorian inspection. The most common reasons why, and how to fix each one before your inspector arrives."
 publishDate: 2025-02-17
+updatedDate: 2026-12-08
 relatedServices: ["pool-barrier-inspection", "re-inspection"]
 ---
 
@@ -74,4 +75,4 @@ Walking your own barrier before an inspection can catch some of the more obvious
 - Look for gaps under the fence, especially in corners and low spots.
 - Check for any overhanging branches or dense foliage against the barrier.
 
-None of this guarantees a pass — some issues, like a barrier height that's marginally under the requirement, need proper measurement to identify — but it can meaningfully improve your odds and save time if a re-inspection is needed. And if your barrier does fail the first time, your first re-inspection is included free in our flat $240 fee, provided it's booked within 60 days — further re-inspections after that are $90 each.
+None of this guarantees a pass — some issues, like a barrier height that's marginally under the requirement, need proper measurement to identify — but it can meaningfully improve your odds and save time if a re-inspection is needed. And if your barrier does fail the first time, you'll get a clear list of what to fix before your inspector comes back for a re-inspection.

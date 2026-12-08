@@ -5,7 +5,7 @@ council: "City of Casey"
 councilRegisterName: "Casey Swimming Pool and Spa Register"
 postcode: "3805"
 metaTitle: "Pool Inspections Narre Warren | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Narre Warren. $240 flat, Form 23 issued on pass, one free re-inspection included. Book within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Narre Warren. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Narre Warren's family-oriented estates have a genuinely high density of above-ground and plunge pools alongside the larger in-ground installations found on bigger blocks, and that mix creates a distinctive compliance picture. Above-ground pools in particular are a common source of confusion for owners, because the rules are different depending on the pool's design — in many cases, the pool wall itself can form part of the compliance barrier, provided it meets the height requirement and doesn't have external features like a ladder or step that make it easy to climb. Getting this assessment right takes an inspector who deals with above-ground installations regularly, not just in-ground pools.
@@ -22,9 +22,9 @@ Narre Warren pools and spas — including above-ground and plunge pools — are 
 
 The most common issue in Narre Warren is above-ground pools with a fixed, non-removable ladder or set of steps providing constant access over the pool wall — turning what should be a compliant barrier into an easy climb for a small child. We also see plunge pools and small spas on newer estate blocks where side-yard access gates don't self-close reliably, often because they were installed as a low-cost afterthought rather than as part of the pool's original barrier design. Roughly one in three Melbourne inspections fail first time, and in Narre Warren, above-ground pool access points are consistently the leading cause.
 
-## Booking your inspection in Narre Warren
+## Getting an inspection in Narre Warren
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with the City of Casey, and we send reminders for both that deadline and your four-year renewal. Narre Warren bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Narre Warren, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with City of Casey, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Narre Warren
 

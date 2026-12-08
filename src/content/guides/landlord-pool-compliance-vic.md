@@ -4,6 +4,7 @@ h1: "Landlord Pool Compliance in Victoria: What Property Managers Need to Know"
 metaTitle: "Landlord Pool Compliance Victoria | Guide"
 metaDescription: "Landlords and property managers carry the same pool barrier compliance obligations as owner-occupiers. Here's what to track across a rental portfolio."
 publishDate: 2025-03-24
+updatedDate: 2026-12-08
 relatedServices: ["rental-pool-compliance", "form-23-certificate"]
 ---
 
@@ -54,4 +55,4 @@ For landlords or property managers overseeing several properties with pools, the
 
 **What if a tenant has added something that causes a fail?** The fix is the same regardless of who added the item — usually relocating it away from the non-climbable zone — but as the owner, arranging that fix (and communicating with the tenant about it) remains your responsibility.
 
-**Is there a bulk or portfolio rate for multiple properties?** Our flat $240 fee applies per property, and we're happy to help coordinate scheduling across a portfolio to make bookings as efficient as possible — get in touch to discuss your properties.
+**Is there a bulk or portfolio rate for multiple properties?** Pricing is set by the inspector, not by us. Get in touch and we'll connect you with an inspector who can quote across your portfolio and discuss scheduling multiple properties.

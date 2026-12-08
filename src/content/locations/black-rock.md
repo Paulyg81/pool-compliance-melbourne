@@ -5,7 +5,7 @@ council: "Bayside City Council"
 councilRegisterName: "Bayside Register of Swimming Pools and Spas"
 postcode: "3193"
 metaTitle: "Pool Inspections Black Rock | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Black Rock. $240 flat, Form 23 issued on pass, one free re-inspection. Book a local inspector within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Black Rock. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Black Rock's coastal blocks tend to combine a pool with elevated timber decking and bushland-style landscaping that suits the cliff-top setting, and both of those things show up repeatedly in the inspections we carry out here. Established native gardens, popular throughout Black Rock for their low water use and coastal hardiness, are lovely to look at but need to be kept well clear of the pool barrier's non-climbable zone. Over the years we've found that overhanging banksia, correa and other native shrubs planted decades ago as small specimens have simply grown into the fence line, creating a climbing point that wasn't there when the barrier was last certified.
@@ -22,9 +22,9 @@ Black Rock properties are registered on the Bayside Register of Swimming Pools a
 
 The two recurring issues in Black Rock are overgrown garden beds encroaching on the non-climbable zone, and decorative garden features — rocks, sculptures, raised garden edging — placed just outside the barrier where they create an unintended step. We also see gate hardware affected by the coastal environment more than in inland suburbs; salt air can accelerate wear on hinges and self-closing mechanisms, so gates that were compliant at installation sometimes no longer close and latch reliably a few years later. Roughly one in three Melbourne inspections fail on the first visit, and Black Rock tracks with that average.
 
-## Booking your inspection in Black Rock
+## Getting an inspection in Black Rock
 
-Our fee is $240 flat, and that includes your first free re-inspection if your barrier doesn't pass the first time, provided it's booked within 60 days. Further re-inspections after that are $90 each. Every inspection is completed by an independent, BPC-registered pool safety inspector, and a Form 23 Certificate of Barrier Compliance is issued on the spot if your barrier passes. From there you have 30 days to lodge it with Bayside City Council, and we send reminders so the deadline isn't missed. Most Black Rock bookings are scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Black Rock, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Bayside City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Black Rock
 

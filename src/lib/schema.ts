@@ -3,7 +3,6 @@ import {
   SITE_URL,
   OPERATOR_NAME,
   PHONE_NUMBER_TEL,
-  PRICE,
   SUBURBS,
 } from "../config";
 import type { Service } from "../config";
@@ -17,7 +16,6 @@ export function localBusinessSchema() {
     alternateName: OPERATOR_NAME,
     url: SITE_URL,
     telephone: `+61${PHONE_NUMBER_TEL.replace(/^0/, "")}`,
-    priceRange: PRICE,
     address: {
       "@type": "PostalAddress",
       addressRegion: "VIC",
@@ -25,7 +23,7 @@ export function localBusinessSchema() {
     },
     areaServed: SUBURBS.map((s) => ({ "@type": "City", name: s.name })),
     description:
-      "Booking service for BPC-registered pool and spa barrier compliance inspections across Melbourne. Form 23 Certificate of Barrier Compliance issued on pass.",
+      "Referral service connecting Melbourne pool and spa owners with independent, BPC-registered barrier compliance inspectors. Form 23 Certificate of Barrier Compliance issued by the inspector on pass.",
   };
 }
 
@@ -45,11 +43,6 @@ export function serviceSchema(service: Service, url: string) {
     areaServed: {
       "@type": "State",
       name: "Victoria",
-    },
-    offers: {
-      "@type": "Offer",
-      price: "240",
-      priceCurrency: "AUD",
     },
   };
 }

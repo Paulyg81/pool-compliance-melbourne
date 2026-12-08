@@ -5,7 +5,7 @@ council: "Wyndham City Council"
 councilRegisterName: "Wyndham Pool and Spa Register"
 postcode: "3030"
 metaTitle: "Pool Inspections Werribee | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Werribee. $240 flat, Form 23 on pass, one free re-inspection included. Book within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Werribee. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Werribee's long-established residential streets sit alongside newer growth areas that have expanded the suburb considerably over the past two decades, and that split gives inspectors here a genuinely wide range of pool ages and barrier types to work with. It's common to inspect an original 1980s or 1990s in-ground pool on one street and a brand-new installation two streets over on the same day. We also regularly see both types on the same property, where an older barrier has been partially updated after a renovation or subdivision but not brought fully into line with the current standard.
@@ -22,9 +22,9 @@ Werribee pools and spas are registered on the Wyndham Pool and Spa Register. Giv
 
 The most common issue in Werribee is a mismatch between an older barrier section and a newer one on the same property, usually following a partial renovation or subdivision where only part of the fence line was updated. We also see ageing gate hardware on original 1980s and 1990s installations that no longer self-latches reliably after decades of use. Around one in three Melbourne barriers fail their first inspection, and in Werribee, inconsistent fence sections following partial upgrades are a leading contributor.
 
-## Booking your inspection in Werribee
+## Getting an inspection in Werribee
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Wyndham City Council, and we send reminders for that deadline and your four-year renewal. Werribee bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Werribee, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Wyndham City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Werribee
 

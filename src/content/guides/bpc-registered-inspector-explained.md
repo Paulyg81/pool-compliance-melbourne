@@ -4,6 +4,7 @@ h1: "What Does 'BPC-Registered' Actually Mean? A Guide for Pool Owners"
 metaTitle: "BPC-Registered Pool Inspector Explained | Guide"
 metaDescription: "What BPC registration means, why it matters for your Form 23, and how to confirm the person inspecting your pool barrier actually holds it."
 publishDate: 2025-04-14
+updatedDate: 2026-12-08
 relatedServices: ["form-23-certificate", "pool-barrier-inspection"]
 ---
 
@@ -40,7 +41,7 @@ Most pool owners have no reason to know the difference between a general buildin
 
 ## How a booking service should handle this
 
-If you're going through a booking or referral service rather than sourcing an inspector yourself, it's worth understanding how they vet the inspectors they dispatch. At Pool Compliance Melbourne, every inspector we work with is independently registered with the BPC specifically for pool barrier compliance — this is a baseline requirement for anyone in our network, not something we check on a case-by-case basis after the fact. Read more about how we operate as a booking service, not an inspection company, on our [about page](/about/).
+If you're going through a booking or referral service rather than sourcing an inspector yourself, it's worth understanding how they vet the inspectors they connect you with. At Pool Compliance Melbourne, every inspector we work with is independently registered with the BPC specifically for pool barrier compliance — this is a baseline requirement for anyone in our network, not something we check on a case-by-case basis after the fact. Read more about how we operate as a referral service, not an inspection company, on our [about page](/about/).
 
 ## Finding out your existing certificate wasn't properly issued
 
@@ -52,7 +53,7 @@ Being BPC-registered doesn't mean every inspector applies the standard identical
 
 ## Why booking services should be transparent about this
 
-Because most owners can't easily tell a properly registered inspector from one who isn't just by looking at a quote or a website, the burden of getting this right shouldn't sit with the customer. A booking service that dispatches inspectors on your behalf should be upfront about how it vets registration, rather than leaving you to independently verify credentials for someone you were referred to. If a provider is vague or evasive when asked how they confirm an inspector's BPC registration, that's worth treating as a warning sign rather than a minor gap in their marketing material.
+Because most owners can't easily tell a properly registered inspector from one who isn't just by looking at a quote or a website, the burden of getting this right shouldn't sit with the customer. A booking or referral service that connects you with inspectors should be upfront about how it vets registration, rather than leaving you to independently verify credentials for someone you were referred to. If a provider is vague or evasive when asked how they confirm an inspector's BPC registration, that's worth treating as a warning sign rather than a minor gap in their marketing material.
 
 ## Frequently asked questions
 

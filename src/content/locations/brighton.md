@@ -5,7 +5,7 @@ council: "Bayside City Council"
 councilRegisterName: "Bayside Register of Swimming Pools and Spas"
 postcode: "3186"
 metaTitle: "Pool Inspections Brighton | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Brighton. $240 flat, Form 23 on pass, one free re-inspection. Book online, we come to you within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Brighton. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Brighton has one of the highest concentrations of backyard pools anywhere in Bayside, and a housing stock that makes barrier compliance more complicated than most owners expect. The suburb's period Edwardian and Victorian homes on generous blocks were mostly built decades before pool barrier standards existed. Where a pool has been added to one of these older properties, it's common to find the barrier improvised from whatever boundary fencing was already there — a brick wall here, a paling fence there, sometimes a hedge filling the gap. Each of these needs to be assessed on its own merits against the current Victorian barrier standard, and inconsistent fence heights along a single boundary are one of the most frequent issues we find during a Brighton inspection.
@@ -22,9 +22,9 @@ Every pool and spa in Bayside must be registered on the Bayside Register of Swim
 
 Across Melbourne, roughly one in three pool barriers fail their first inspection, and Brighton's numbers track closely with that average. The most common issues we see locally are: garden features (pots, outdoor furniture, low retaining walls) placed within the 900mm non-climbable zone outside the fence; gates that have been re-hung or adjusted over the years and no longer self-close and latch reliably; and side-return brick walls that predate the pool and sit just under the required height once ground level changes are accounted for. None of these are usually expensive to fix, but they do need to be corrected and re-inspected before a Form 23 can be issued.
 
-## Booking your inspection in Brighton
+## Getting an inspection in Brighton
 
-Our flat $240 fee covers the full inspection, and if your barrier doesn't pass the first time, your first follow-up re-inspection is included free provided it's booked within 60 days. Further re-inspections after that are $90 each. Every inspection is carried out by an independent, BPC-registered pool safety inspector, and if your barrier passes, we issue your Form 23 Certificate of Barrier Compliance on the spot. From there, you have 30 days to lodge it with Bayside City Council, and we send reminders so that deadline doesn't slip. Most Brighton bookings are scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Brighton, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Bayside City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Brighton
 

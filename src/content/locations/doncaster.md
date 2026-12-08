@@ -5,7 +5,7 @@ council: "Manningham City Council"
 councilRegisterName: "Manningham Pool and Spa Register"
 postcode: "3108"
 metaTitle: "Pool Inspections Doncaster | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Doncaster. $240 flat, Form 23 issued on pass, one free re-inspection. 48-hour scheduling."
+metaDescription: "BPC-registered pool barrier inspections in Doncaster. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Doncaster has seen one of the strongest runs of knockdown-rebuild activity in Melbourne's east over the past decade, and that shows up clearly in the pools we inspect here. A large share of Doncaster pools were installed as part of a new-build project, often alongside premium landscaping and architectural fencing rather than a basic paling fence. Frameless glass panels, powder-coated aluminium fencing and multi-point locking gate systems are all common — and while these products are generally well suited to meeting the barrier standard, they still trip up first-time inspections more often than owners expect, usually because of how the self-latching mechanism was set at installation rather than any fault with the product itself.
@@ -22,9 +22,9 @@ Doncaster pools and spas are registered on the Manningham Pool and Spa Register,
 
 The leading cause in Doncaster is gate hardware — specifically, self-latching mechanisms on glass and aluminium gates that don't engage reliably from every angle, or that have drifted out of alignment since installation. We also see landscaping features common to newer builds, like built-in planter boxes or feature walls, positioned within the non-climbable zone by landscapers who weren't specifically briefed on pool barrier requirements. Roughly one in three Melbourne barriers fail their first inspection, and in Doncaster, gate hardware issues on otherwise well-built modern fencing are the most frequent reason.
 
-## Booking your inspection in Doncaster
+## Getting an inspection in Doncaster
 
-The fee is $240 flat, and if your barrier doesn't pass initially, your first re-inspection once the gate or landscaping issue is fixed is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector conducts the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Manningham City Council, and we handle reminders for both that deadline and your four-year renewal. Doncaster bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Doncaster, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Manningham City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Doncaster
 

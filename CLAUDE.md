@@ -15,7 +15,8 @@ Static marketing and SEO site for poolcompliancemelbourne.com.au.
 
 ## Source of truth
 
-- `src/config.ts` holds all business facts: phone, email, price, guarantee terms, ABN, form webhook, `SERVICES`, `SUBURBS`. Pages and guides should use these constants, not hard-coded values.
+- `src/config.ts` holds all business facts: phone, email, ABN, form webhook, `PRICING_NOTE`, `DISCLOSURE`, `SERVICES`, `SUBURBS`. Pages and guides should use these constants, not hard-coded values.
+- **Referral model (since Dec 2026):** we connect owners with independent BPC-registered inspectors. No prices, flat fees, free re-inspections or scheduling promises anywhere on the site; the inspector quotes directly. The only dollar figure on the site is the $1,600+ non-compliance penalty.
 - `FORM_WEBHOOK_URL` is a GHL inbound webhook (workflow "PCM - Website Quote Form"). `ABN` is still a placeholder. Never invent replacements.
 
 ## Content

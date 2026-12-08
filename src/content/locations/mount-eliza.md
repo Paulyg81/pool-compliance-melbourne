@@ -5,7 +5,7 @@ council: "Mornington Peninsula Shire"
 councilRegisterName: "Mornington Peninsula Pool and Spa Register"
 postcode: "3930"
 metaTitle: "Pool Inspections Mount Eliza | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Mount Eliza. $240 flat, Form 23 on pass, one free re-inspection included. Book within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Mount Eliza. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Mount Eliza's elevated, tree-lined blocks are among the most scenic in Melbourne's south-east, and the terrain that makes the views possible also makes pool barrier compliance more involved than on a flat suburban block. Pools with sweeping bay views are frequently built on sloped land, with split-level barriers, timber boardwalks connecting different parts of the garden, and clifftop-style safety fencing where the land falls away sharply. Each transition — from a standard fence panel to a boardwalk railing, or from a boardwalk railing to a retaining wall — is a point where compliance can quietly slip if it isn't checked as a complete system.
@@ -22,9 +22,9 @@ Mount Eliza pools and spas are registered on the Mornington Peninsula Pool and S
 
 The clearest pattern in Mount Eliza is gate self-closing devices affected by wind exposure and elevation, along with boardwalk and split-level barrier transitions where a change in height or material isn't consistent with the rest of the fence line. We also see established coastal gardens with plantings that have grown into the non-climbable zone over time, similar to nearby Black Rock and Beaumaris. Around one in three Melbourne barriers fail their first inspection, and Mount Eliza's elevated, wind-exposed terrain is a consistent contributing factor.
 
-## Booking your inspection in Mount Eliza
+## Getting an inspection in Mount Eliza
 
-The fee is $240 flat, with your first re-inspection included free if your barrier doesn't pass initially, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge it with Mornington Peninsula Shire, and we send reminders for that deadline and your four-year renewal. Mount Eliza bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Mount Eliza, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Mornington Peninsula Shire, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Mount Eliza
 

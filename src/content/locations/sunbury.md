@@ -5,7 +5,7 @@ council: "Hume City Council"
 councilRegisterName: "Hume Pool and Spa Register"
 postcode: "3429"
 metaTitle: "Pool Inspections Sunbury | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Sunbury. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Sunbury. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Sunbury's history as a semi-rural town on Melbourne's north-western fringe means it has a genuinely distinctive property mix compared to most of the suburbs we cover — larger, acreage-style properties with established pools sit alongside a considerable wave of newer estate development as Melbourne's growth has pushed further out to meet it. That combination means we see both the wear-related compliance issues typical of an older, larger property, and the builder-fencing issues typical of a newer estate, sometimes within a few streets of each other.
@@ -22,9 +22,9 @@ Every pool and spa in Sunbury needs to be listed on the Hume Pool and Spa Regist
 
 On larger, established Sunbury properties, the most common issues are ageing gate hardware and secondary gates along longer boundary runs that have been propped open or left unmaintained. On newer estate properties, builder-supplied fencing with self-latching hardware that hasn't been correctly adjusted is the leading cause, similar to the pattern seen across Melbourne's other growth corridor suburbs. Around one in three Melbourne barriers fail their first inspection, and in Sunbury the specific cause tends to track closely with how old the property and its pool actually are.
 
-## Booking your inspection in Sunbury
+## Getting an inspection in Sunbury
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Hume City Council, and we send reminders for that deadline and your four-year renewal. Sunbury bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Sunbury, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Hume City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## A growing suburb with a long memory
 

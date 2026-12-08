@@ -1,13 +1,13 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
-import { SITE_NAME, OPERATOR_NAME, PRICE, EMAIL, GUARANTEE_FULL, RE_INSPECTION_FEE } from "../config";
+import { SITE_NAME, OPERATOR_NAME, EMAIL } from "../config";
 
-const lastUpdated = "23 July 2026";
+const lastUpdated = "8 December 2026";
 ---
 <Layout
   title="Terms of Service | Pool Compliance Melbourne"
-  description="Terms of service for Pool Compliance Melbourne, a booking service operated by CertCycle for independent pool and spa barrier inspections."
+  description="Terms of service for Pool Compliance Melbourne, a referral service operated by CertCycle connecting owners with independent pool and spa inspectors."
   path="/terms/"
 >
   <Breadcrumbs items={[{ name: "Terms of Service", path: "/terms/" }]} />
@@ -18,44 +18,24 @@ const lastUpdated = "23 July 2026";
 
     <div class="prose-content">
       <p>
-        These terms govern your use of this website and our booking service. By booking through
+        These terms govern your use of this website and our referral service. By submitting an enquiry through
         {SITE_NAME}, operated by {OPERATOR_NAME}, you agree to these terms.
       </p>
 
-      <h2>Our role as a booking service</h2>
+      <h2>Our role as a referral service</h2>
       <p>
-        {SITE_NAME} is a booking service. We are not a pool safety inspection company, and we do not carry out
+        {SITE_NAME} is a referral service. We are not a pool safety inspection company, and we do not carry out
         pool or spa barrier inspections ourselves. All inspections are performed by independent, third-party
         inspectors registered with the Building and Plumbing Commission (BPC) specifically for pool barrier
-        compliance. When you book through us, we arrange and coordinate an inspection with one of these independent
-        inspectors on your behalf.
+        compliance. When you submit an enquiry, we pass your details to one of these independent inspectors, who
+        contacts you directly.
       </p>
 
-      <h2>Bookings and pricing</h2>
+      <h2>Pricing, scheduling and payment</h2>
       <p>
-        Our standard fee for a residential pool or spa barrier inspection is {PRICE}, inclusive of the inspection
-        and the Form 23 Certificate of Barrier Compliance if your barrier passes. {GUARANTEE_FULL} This free
-        re-inspection applies only where the original inspection was booked through us. Re-inspections following an
-        inspection originally carried out by a different provider, and any re-inspection beyond the first, are
-        charged at {RE_INSPECTION_FEE} (or our standard {PRICE} fee where a different provider carried out the
-        original inspection).
-      </p>
-      <p>
-        Prices are current at the time of publishing and may be updated from time to time. The price confirmed at
-        the time of your booking will apply to that booking.
-      </p>
-
-      <h2>Scheduling</h2>
-      <p>
-        We aim to schedule inspections within 48 hours of booking, subject to inspector availability and reasonable
-        access to your property. Scheduling times are estimates, not guaranteed windows, and may be affected by
-        factors outside our control, including weather and inspector availability.
-      </p>
-
-      <h2>Cancellations and rescheduling</h2>
-      <p>
-        You can cancel or reschedule a booking by contacting us with reasonable notice. Repeated late cancellations
-        or missed appointments without notice may affect our ability to offer future scheduling flexibility.
+        We do not set prices or take payment for inspections. Your inspector quotes you directly, and pricing,
+        scheduling, payment, re-inspections, cancellations and rescheduling are agreed between you and your
+        inspector. Submitting an enquiry through us is free and does not oblige you to proceed.
       </p>
 
       <h2>Inspection outcomes</h2>
@@ -68,7 +48,7 @@ const lastUpdated = "23 July 2026";
 
       <h2>Your responsibilities</h2>
       <ul>
-        <li>Providing accurate contact and property details when booking.</li>
+        <li>Providing accurate contact and property details in your enquiry.</li>
         <li>Providing reasonable access to the pool or spa barrier area at the scheduled time.</li>
         <li>Arranging and paying for any repairs identified as necessary to pass an inspection.</li>
         <li>Lodging your Form 23 Certificate of Barrier Compliance with your local council within the required 30-day window.</li>
@@ -78,7 +58,7 @@ const lastUpdated = "23 July 2026";
       <h2>Limitation of liability</h2>
       <p>
         To the maximum extent permitted by law, {OPERATOR_NAME} is not liable for any loss or damage arising from
-        the acts or omissions of independent inspectors, delays in scheduling, or your failure to meet council
+        the acts or omissions of independent inspectors, pricing or scheduling agreed with an inspector, or your failure to meet council
         registration or lodgement obligations. Nothing in these terms excludes, restricts or modifies any consumer
         guarantee, right or remedy under the Australian Consumer Law that cannot lawfully be excluded.
       </p>

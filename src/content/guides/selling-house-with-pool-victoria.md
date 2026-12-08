@@ -4,6 +4,7 @@ h1: "Selling a House With a Pool in Victoria: What You Need to Know"
 metaTitle: "Selling a House With a Pool in Victoria | Guide"
 metaDescription: "Vendors selling a Victorian property with a pool or spa need a valid Form 23 Certificate of Barrier Compliance. Here's what to arrange, and when."
 publishDate: 2025-03-17
+updatedDate: 2026-12-08
 relatedServices: ["pre-sale-pool-inspection", "form-23-certificate"]
 ---
 
@@ -42,7 +43,7 @@ If your pool has never been registered with council — which does happen, parti
 ## A practical pre-sale timeline
 
 1. **As soon as you decide to sell:** book your pool barrier inspection. This gives maximum buffer time if repairs and a re-inspection are needed.
-2. **If the barrier fails:** action the repairs promptly and book your included first re-inspection within 60 days to keep it free.
+2. **If the barrier fails:** action the repairs promptly and arrange your re-inspection with your inspector as soon as the work is done.
 3. **Once you have a current Form 23:** keep it with your other sale documents (title, building reports, other disclosures) ready to provide to the buyer's conveyancer.
 4. **At settlement:** the valid Form 23 should be handed over as part of the standard sale documentation.
 
@@ -52,6 +53,6 @@ If your pool has never been registered with council — which does happen, parti
 
 **What if the buyer wants their own inspection anyway?** That's their choice to arrange, but it doesn't remove your obligation as the vendor to provide a valid Form 23.
 
-**How long does the whole process take?** A standard inspection can typically be scheduled within 48 hours of booking, with the Form 23 issued on the day if the barrier passes. If repairs are needed, timing depends on how quickly the specific fix can be completed, though most issues we see are resolved within a few days.
+**How long does the whole process take?** Timing depends on inspector availability, so it pays to start early, and the Form 23 is issued on the day if the barrier passes. If repairs are needed, timing depends on how quickly the specific fix can be completed, though most issues we see are resolved within a few days.
 
 **Does this apply to spas too, not just full-size pools?** Yes — any spa holding more than 300mm of water needs a valid Form 23 for the sale, exactly the same as a swimming pool.

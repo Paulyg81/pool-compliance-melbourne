@@ -5,7 +5,7 @@ council: "Mornington Peninsula Shire"
 councilRegisterName: "Mornington Peninsula Pool and Spa Register"
 postcode: "3931"
 metaTitle: "Pool Inspections Mornington | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Mornington. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Mornington. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Mornington's long history as a Peninsula holiday destination has left it with one of the more varied pool stocks we inspect anywhere on the bay side of Melbourne. Original beachside weekenders — modest cottages built decades ago for summer use — sit alongside a wave of substantial rebuilds as more owners convert holiday properties into full-time homes. Each generation of building brought a different approach to pool fencing, so it's genuinely common to find a barrier here that was compliant under a standard several revisions old, simply because the property changed hands or use infrequently enough that nobody revisited it.
@@ -22,9 +22,9 @@ Mornington pools and spas are registered on the Mornington Peninsula Pool and Sp
 
 The clearest pattern here is barriers built to an older standard that were never revisited once the property's use changed from occasional to permanent. We also see coastal-style landscaping — established native gardens, sandy or shell-path surrounds — encroaching on the non-climbable zone, similar to other Bayside and Peninsula suburbs. Salt air affects gate hardware here too, with hinges and self-closing springs wearing faster than they would further inland. Around one in three Melbourne barriers fail their first inspection, and in Mornington, ageing barriers on properties recently converted to full-time use are a leading contributor.
 
-## Booking your inspection in Mornington
+## Getting an inspection in Mornington
 
-The fee is $240 flat, and if your barrier doesn't pass initially, your first re-inspection is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Mornington Peninsula Shire, and we send reminders covering that deadline and your four-year renewal. Mornington bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Mornington, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Mornington Peninsula Shire, and we send reminders for that deadline and your four-year renewal.
 
 ## What to expect if you've just bought a Mornington property
 

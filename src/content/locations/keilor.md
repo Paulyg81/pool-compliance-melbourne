@@ -5,7 +5,7 @@ council: "Brimbank City Council"
 councilRegisterName: "Brimbank Pool and Spa Register"
 postcode: "3036"
 metaTitle: "Pool Inspections Keilor | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Keilor. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Keilor. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Keilor's position along the Maribyrnong River gives it one of the more distinctive property mixes in Melbourne's west — a historic township core with larger, older rural-residential-style blocks near the river flats, surrounded by more conventional suburban development on the higher ground around it. Pools on the older, larger riverside-adjacent properties tend to have generous surrounding land and longer fence runs, while those on the newer surrounding streets follow a more standard suburban footprint. Both bring genuinely different compliance considerations.
@@ -22,9 +22,9 @@ Every pool and spa in Keilor needs to be listed on the Brimbank Pool and Spa Reg
 
 On larger, older Keilor properties, secondary gates along longer boundary runs that have been propped open or left without proper self-closing hardware are the most common issue. On standard suburban blocks, ageing fencing and gate hardware typical of an established Melbourne street are the more usual cause. Around one in three Melbourne barriers fail their first inspection, and in Keilor, which pattern applies tends to depend heavily on how large and how old the specific property is.
 
-## Booking your inspection in Keilor
+## Getting an inspection in Keilor
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Brimbank City Council, and we send reminders for that deadline and your four-year renewal. Keilor bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Keilor, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Brimbank City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## River-adjacent properties and ground conditions
 

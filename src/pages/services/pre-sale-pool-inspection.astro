@@ -5,7 +5,7 @@ import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
 import CTA from "../../components/CTA.astro";
 import { serviceSchema } from "../../lib/schema";
-import { SITE_URL, PRICE, SUBURBS, SERVICES, GUARANTEE_FULL, RE_INSPECTION_WINDOW_DAYS } from "../../config";
+import { SITE_URL, SUBURBS, SERVICES, PRICING_NOTE } from "../../config";
 
 const service = SERVICES.find((s) => s.slug === "pre-sale-pool-inspection")!;
 const url = `${SITE_URL}/services/${service.slug}/`;
@@ -25,7 +25,7 @@ const faqs = [
       "Yes. Vendors are required to provide a valid Certificate of Barrier Compliance to the purchaser as part of selling a property with a pool or spa, and it needs to be current at the time of sale.",
   },
   {
-    question: "When should I book a pre-sale inspection?",
+    question: "When should I arrange a pre-sale inspection?",
     answer:
       "As early as possible — ideally as one of the first things you organise once you decide to sell, well before your campaign launches. This gives you time to fix any issues without settlement pressure, since about one in three barriers fail their first inspection.",
   },
@@ -42,7 +42,7 @@ const faqs = [
   {
     question: "What happens if the barrier fails during a sale campaign?",
     answer:
-      `You'll get a clear list of what needs fixing — usually straightforward items like a gate adjustment or relocating garden features. Your first re-inspection is included free provided it's booked within ${RE_INSPECTION_WINDOW_DAYS} days, so this doesn't need to hold up your campaign if you act on it early.`,
+      `You'll get a clear list of what needs fixing — usually straightforward items like a gate adjustment or relocating garden features. Once those are fixed, your inspector returns for a re-inspection, so this doesn't need to hold up your campaign if you act on it early.`,
   },
   {
     question: "What if my pool fails the re-inspection too?",
@@ -91,7 +91,7 @@ const faqs = [
     </div>
 
     <CTA
-      heading={`Book your pre-sale inspection — ${PRICE} flat`}
+      heading="Get connected for your pre-sale inspection"
       subtext="Get your Form 23 sorted before your campaign launches, not during settlement."
     />
 
@@ -115,8 +115,7 @@ const faqs = [
 
       <h2>Pricing</h2>
       <p>
-        Pre-sale inspections are charged at the same {PRICE} flat fee as a standard inspection, including your Form
-        23 on a pass. {GUARANTEE_FULL} See our <a href="/pricing/">full pricing breakdown</a>.
+        {PRICING_NOTE} See our <a href="/pricing/">pricing page</a> for what affects the cost.
       </p>
 
       <h2>Related guides</h2>

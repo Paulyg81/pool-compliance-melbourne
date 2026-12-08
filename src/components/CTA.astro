@@ -1,6 +1,6 @@
 ---
 import PhoneIcon from "../icons/PhoneIcon.astro";
-import { PHONE_NUMBER, PHONE_NUMBER_TEL, PRICE, GUARANTEE_SHORT } from "../config";
+import { PHONE_NUMBER, PHONE_NUMBER_TEL } from "../config";
 
 export interface Props {
   heading?: string;
@@ -8,8 +8,8 @@ export interface Props {
   quoteHref?: string;
 }
 const {
-  heading = `Book a BPC-registered inspector — ${PRICE} flat`,
-  subtext = `${GUARANTEE_SHORT}. Form 23 issued on the spot when it passes.`,
+  heading = "Get connected with a BPC-registered inspector",
+  subtext = "Tell us about your pool or spa and we'll put you in touch with an independent local inspector. Free, no-obligation quote. Form 23 issued on the spot when your barrier passes.",
   quoteHref = "#quote-form",
 } = Astro.props;
 ---
@@ -28,7 +28,7 @@ const {
       href={quoteHref}
       class="inline-flex items-center gap-2 rounded-lg border-2 border-white/30 hover:border-white/60 text-white font-bold px-6 py-3.5 transition-colors w-full sm:w-auto justify-center"
     >
-      Get a free quote
+      Request a quote
     </a>
   </div>
 </section>

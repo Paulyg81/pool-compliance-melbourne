@@ -5,7 +5,7 @@ council: "Moonee Valley City Council"
 councilRegisterName: "Moonee Valley Pool and Spa Register"
 postcode: "3040"
 metaTitle: "Pool Inspections Essendon | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Essendon. $240 flat, Form 23 issued on pass, one free re-inspection. Book within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Essendon. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Essendon's inner-north character homes sit on noticeably narrower blocks than many of the suburbs further out, and that has a direct effect on how pools are fitted in and fenced. It's common for an Essendon pool to sit tight against a side or rear boundary, sharing a fence line with a neighbouring property rather than standing on an independent boundary of its own. That arrangement is perfectly compliant when done correctly, but it does mean shared fencing and the precise position of gates relative to the non-climbable zone need particularly careful checking, since there's often very little margin for error on a narrow block.
@@ -22,9 +22,9 @@ Essendon pools and spas are registered on the Moonee Valley Pool and Spa Registe
 
 The most common issue in Essendon is a shared boundary fence that functions well as a property boundary but doesn't meet the taller, gap-free standard required specifically for a pool barrier — often because it was built to a general fencing standard rather than the pool-specific one. We also see gates positioned very close to a side boundary on narrow blocks, where the tight space makes it easy for the non-climbable zone to be compromised by whatever is stored nearby, from bins to garden tools. Around one in three Melbourne barriers fail their first inspection, and in Essendon, shared boundary fencing not meeting the pool-specific standard is a leading cause.
 
-## Booking your inspection in Essendon
+## Getting an inspection in Essendon
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Moonee Valley City Council, and we send reminders for that deadline and your four-year renewal. Essendon bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Essendon, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Moonee Valley City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Essendon
 

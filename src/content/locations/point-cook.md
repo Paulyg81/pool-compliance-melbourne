@@ -5,7 +5,7 @@ council: "Wyndham City Council"
 councilRegisterName: "Wyndham Pool and Spa Register"
 postcode: "3030"
 metaTitle: "Pool Inspections Point Cook | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Point Cook. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Point Cook. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Point Cook's growth over the last fifteen years has been among the fastest of any Melbourne suburb, and a very high proportion of homes here have a pool installed as part of the original build rather than added later. Wyndham City Council has also been one of Melbourne's most active councils in identifying unregistered pools, including through aerial imagery review of established estates, which means Point Cook owners are more likely than in many suburbs to have already received correspondence about registering their pool or booking a compliance inspection.
@@ -22,9 +22,9 @@ Every pool and spa in Point Cook needs to appear on the Wyndham Pool and Spa Reg
 
 The most common issue in Point Cook is builder-supplied fencing that looks compliant but falls short on a specific technical point — often gate self-latching hardware that hasn't been correctly adjusted, or a fence height that's marginally under 1200mm once ground level and pavers are taken into account. We also see garden edging and small retaining walls installed as part of first-time landscaping positioned within the non-climbable zone. Around one in three Melbourne barriers fail their first inspection, and in Point Cook, builder-grade fencing that hasn't been specifically checked against the barrier standard is consistently the leading cause.
 
-## Booking your inspection in Point Cook
+## Getting an inspection in Point Cook
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Wyndham City Council, and we send reminders for that deadline and your four-year renewal. Point Cook bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Point Cook, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Wyndham City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Point Cook
 

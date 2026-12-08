@@ -5,7 +5,7 @@ council: "Knox City Council"
 councilRegisterName: "Knox Pool and Spa Register"
 postcode: "3178"
 metaTitle: "Pool Inspections Rowville | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Rowville. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Rowville. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Rowville came into its own as a family suburb through the 1980s, 1990s and 2000s, and that development wave left it with one of the higher backyard pool ownership rates in Melbourne's outer south-east. Blocks here tend to be generous by newer-suburb standards, and a pool was a common addition either at build or within the first decade of ownership for a large share of Rowville's original family homes. That means we see a genuine concentration of pools now sitting somewhere in the middle of their compliance life — old enough that original fencing has had real time to wear, but not so old that owners assume it predates all registration requirements.
@@ -22,9 +22,9 @@ Every pool and spa in Rowville needs to be listed on the Knox Pool and Spa Regis
 
 The dominant pattern in Rowville is age-related hardware wear on barriers installed during the suburb's original growth period — gate hinges and self-closing springs that have simply done their two or three decades of service and need adjustment or replacement. We also see established garden beds, planted when the property was new and now considerably larger, encroaching on the non-climbable zone in ways that developed gradually enough to go unnoticed. Around one in three Melbourne barriers fail their first inspection, and in Rowville, cumulative wear on original fencing is consistently the leading factor.
 
-## Booking your inspection in Rowville
+## Getting an inspection in Rowville
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Knox City Council, and we send reminders for that deadline and your four-year renewal. Rowville bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Rowville, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Knox City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Why timing matters for Rowville's pool stock
 

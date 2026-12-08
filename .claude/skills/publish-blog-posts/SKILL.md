@@ -16,12 +16,15 @@ house style: Australian English, ~1,200+ words, genuine regulatory expertise, no
 statistics, general accurate statements where a specific fact isn't certain, FAQ section at
 the end, internal links to relevant `/services/` pages using markdown link syntax.
 
-Also skim `src/config.ts` for the current `PRICE`, `GUARANTEE_SHORT`, `GUARANTEE_FULL`,
-`RE_INSPECTION_FEE`, and `RE_INSPECTION_WINDOW_DAYS` constants — reuse these facts
-consistently rather than restating old figures from memory. If pricing/guarantee terms in
-this file look different from what an older guide says, trust `config.ts` — it's the
-source of truth and the older guide is presumably stale (fix it if you notice one, but
-that's secondary to the main job).
+Also read `PRICING_NOTE` and `DISCLOSURE` in `src/config.ts`. The site runs a **referral model**:
+Pool Compliance Melbourne connects owners with independent, BPC-registered inspectors and does
+not perform inspections, set prices, or offer any guarantee or free re-inspection. Never write a
+dollar figure for an inspection or re-inspection, a "flat fee", a "free re-inspection", or a
+scheduling promise such as "within 48 hours". When cost comes up, say the local inspector quotes
+directly and confirms the price before anything is booked. Describe us as connecting the reader
+with an inspector, not as booking, dispatching or inspecting. The only dollar figure already
+established on the site is that non-compliance penalties can exceed $1,600. If you notice an older
+guide that still quotes a price or guarantee, fix it (secondary to the main job).
 
 ## 2. Pick topics
 
@@ -80,11 +83,13 @@ build that fails these checks.
 
 ## 6. Commit and push
 
+Before committing, run `git fetch origin main` and merge if `main` has moved (never force-push).
+
 ```
 git add -A
 git commit -m "Add guides: <topic 1>, <topic 2>
 
-Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>"
+Co-Authored-By: Claude <noreply@anthropic.com>"
 git push origin main
 ```
 

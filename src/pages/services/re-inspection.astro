@@ -5,7 +5,7 @@ import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
 import CTA from "../../components/CTA.astro";
 import { serviceSchema } from "../../lib/schema";
-import { SITE_URL, PRICE, SUBURBS, SERVICES, RE_INSPECTION_FEE, RE_INSPECTION_WINDOW_DAYS, GUARANTEE_FULL } from "../../config";
+import { SITE_URL, SUBURBS, SERVICES, PRICING_NOTE } from "../../config";
 
 const service = SERVICES.find((s) => s.slug === "re-inspection")!;
 const url = `${SITE_URL}/services/${service.slug}/`;
@@ -20,29 +20,29 @@ const linkedSuburbs = [
 
 const faqs = [
   {
-    question: "Is the re-inspection really free?",
+    question: "How much does a re-inspection cost?",
     answer:
-      `Your first re-inspection is free, provided it's a follow-up to an inspection you originally booked with us and it's booked within ${RE_INSPECTION_WINDOW_DAYS} days of that original visit. Outside that window, or for any additional re-inspection after that, the standard ${RE_INSPECTION_FEE} re-check fee applies.`,
+      "Re-inspection fees are set by your inspector, not by us. Ask about them when you get your original quote, so you know the cost upfront if a second visit is needed.",
   },
   {
-    question: "How long do I have to fix issues before booking the re-inspection?",
+    question: "How long do I have to fix issues before the re-inspection?",
     answer:
-      `You have ${RE_INSPECTION_WINDOW_DAYS} days from your original inspection to get the identified issues fixed and your free re-inspection booked. We'd still recommend acting promptly — most repairs are quick — but that's the cut-off for the free follow-up to apply.`,
+      "Ask your inspector, since timeframes and any conditions on the follow-up visit are agreed with them. We'd recommend acting promptly either way, as most repairs are quick.",
   },
   {
     question: "What if I was inspected by a different provider and failed?",
     answer:
-      "We can still carry out your re-inspection, though it would be booked as a standard inspection at our usual flat fee rather than a free follow-up, since the original inspection wasn't through us.",
+      "That's fine. Send us your details and we'll connect you with a BPC-registered inspector who can carry out the follow-up assessment.",
   },
   {
-    question: "Do I need to prove the issues have been fixed before booking?",
+    question: "Do I need to prove the issues have been fixed before the re-inspection?",
     answer:
-      "No — the re-inspection itself is how the fix gets confirmed. Just let us know the original issues have been addressed and we'll book the follow-up visit.",
+      "No. The re-inspection itself is how the fix gets confirmed. Let your inspector know the original issues have been addressed and they'll arrange the follow-up visit.",
   },
   {
     question: "What if my pool fails the re-inspection too?",
     answer:
-      `Most properties pass on the second visit once the original issues are fixed — it's uncommon to fail twice. If it does happen, further re-inspections are ${RE_INSPECTION_FEE} each. Keep in mind the free re-check only applies to your first re-inspection, booked within ${RE_INSPECTION_WINDOW_DAYS} days of the original visit — every visit after that is charged at the standard re-check rate.`,
+      "Most properties pass on the second visit once the original issues are fixed, and it's uncommon to fail twice. If it does happen, your inspector will explain what's still outstanding before another visit.",
   },
 ];
 ---
@@ -60,8 +60,7 @@ const faqs = [
 
     <div class="prose-content max-w-3xl">
       <p>
-        Failing a pool barrier inspection is a lot more common than most owners expect — around one in three
-        barriers fail on the first visit. It's rarely a sign of anything seriously wrong; it's usually one or two
+        Failing a pool barrier inspection is a lot more common than most owners expect. It's rarely a sign of anything seriously wrong; it's usually one or two
         specific, fixable issues that simply need to be corrected before a Form 23 Certificate of Barrier Compliance
         can be issued. The re-inspection is the follow-up visit that confirms those fixes and gets you across the
         line.
@@ -78,7 +77,7 @@ const faqs = [
 
       <h2>How the re-inspection works</h2>
       <p>
-        Once the issues from your original report have been addressed, get in touch to book your follow-up visit.
+        Once the issues from your original report have been addressed, get in touch with your inspector to arrange your follow-up visit.
         Your inspector will specifically check the items identified in the first report, confirm they've been
         resolved, and reassess the barrier as a whole. If everything now meets the standard, your Form 23 is issued
         on the spot, the same as a first-time pass.
@@ -86,32 +85,21 @@ const faqs = [
     </div>
 
     <CTA
-      heading="Book your free re-inspection"
-      subtext={GUARANTEE_FULL}
+      heading="Need a re-inspection?"
+      subtext="Fixed the issues on your report? We'll connect you with a BPC-registered inspector for your follow-up visit. Free, no-obligation quote."
     />
 
     <div class="prose-content max-w-3xl">
-      <h2>Why the first re-inspection is included, not charged separately</h2>
+      <h2>If your first inspection was with someone else</h2>
       <p>
-        Since roughly a third of barriers fail their first inspection, charging a full second call-out fee for what
-        is often a very minor fix doesn't reflect how routine this outcome actually is. Our {PRICE} flat fee is
-        structured with that in mind — it covers the original inspection and one free follow-up visit, provided
-        repairs are made and the re-inspection is booked within {RE_INSPECTION_WINDOW_DAYS} days. Further visits
-        after that are charged at {RE_INSPECTION_FEE} each, which covers the inspector's return trip and gives you
-        a real incentive to get the fix right the first time rather than treat re-checks as unlimited.
-      </p>
-
-      <h2>If your first inspection wasn't with us</h2>
-      <p>
-        We can still carry out a re-inspection if a different provider assessed your barrier initially. In that
-        case, it's treated as a standard inspection at our usual {PRICE} flat fee, since the free re-inspection
-        guarantee applies specifically to inspections originally booked through us.
+        You don't need to go back to the same inspector. If a different provider assessed your barrier initially,
+        we can still connect you with a BPC-registered inspector for the follow-up assessment.
       </p>
 
       <h2>Pricing</h2>
       <p>
-        {GUARANTEE_FULL} Re-inspections following another provider's original inspection are charged at our
-        standard {PRICE} flat rate. See our <a href="/pricing/">full pricing breakdown</a> for more detail.
+        {PRICING_NOTE} Re-inspection fees are set by your inspector, so ask about them upfront. See our
+        <a href="/pricing/">pricing page</a> for what affects the cost.
       </p>
 
       <h2>Related guides</h2>
@@ -122,7 +110,7 @@ const faqs = [
       </ul>
 
       <h2>Available across Melbourne</h2>
-      <p>We carry out re-inspections across the metro area, including:</p>
+      <p>We connect owners with inspectors for re-inspections across the metro area, including:</p>
       <ul class="columns-2 sm:columns-3">
         {linkedSuburbs.map((s) => (
           <li><a href={`/locations/${s.slug}/`}>Re-inspections {s.name}</a></li>

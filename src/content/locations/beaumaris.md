@@ -5,7 +5,7 @@ council: "Bayside City Council"
 councilRegisterName: "Bayside Register of Swimming Pools and Spas"
 postcode: "3193"
 metaTitle: "Pool Inspections Beaumaris | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Beaumaris. $240 flat, Form 23 certificate on pass, one free re-inspection included. Local, 48-hour scheduling."
+metaDescription: "BPC-registered pool barrier inspections in Beaumaris. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Beaumaris has one of the highest rates of in-ground pool ownership anywhere in Melbourne's south-east, and the suburb's terrain plays a bigger role in barrier compliance here than almost anywhere else we work. Many Beaumaris blocks slope toward the cliffs and the bay, which means pools are often built into split-level backyards with retaining walls, steps, and decking at multiple heights. That's a very different compliance picture to a flat block with a simple perimeter fence — every change in ground level around the pool has the potential to affect the barrier's effective height, and retaining walls that double as part of the barrier need particular scrutiny.
@@ -22,9 +22,9 @@ Beaumaris pools and spas are registered on the Bayside Register of Swimming Pool
 
 Sloping blocks and coastal-style landscaping are behind most of the fails we record in Beaumaris. Retaining walls or garden beds built up against the outside of the barrier can reduce the effective non-climbable zone to nothing, and established native planting — a Beaumaris favourite — can grow into a fence line over the years and create a foothold that wasn't there when the barrier was first certified. Timber decking around split-level pools is another common issue, particularly where a step or landing brings the ground level up close to gate height. Around a third of first inspections across Melbourne turn up an issue like this, and Beaumaris is no exception.
 
-## Booking your inspection in Beaumaris
+## Getting an inspection in Beaumaris
 
-The inspection fee is $240 flat, and if issues are found, your first re-inspection is included free, provided it's booked within 60 days of the original visit. Further re-inspections after that are $90 each. Every visit is carried out by an independent, BPC-registered inspector, and if your barrier passes we issue a Form 23 Certificate of Barrier Compliance on the day. You then have 30 days to lodge it with Bayside City Council, and we send reminders so nothing slips through the cracks. Most Beaumaris bookings are scheduled within 48 hours of getting in touch.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Beaumaris, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Bayside City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Beaumaris
 

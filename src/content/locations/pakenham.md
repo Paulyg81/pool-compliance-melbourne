@@ -5,7 +5,7 @@ council: "Cardinia Shire Council"
 councilRegisterName: "Cardinia Pool and Spa Register"
 postcode: "3810"
 metaTitle: "Pool Inspections Pakenham | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Pakenham. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Pakenham. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Pakenham has been one of the fastest-growing suburbs anywhere in Australia over the past decade, and that growth has brought an enormous volume of new house-and-land package pools with it. A large share of Pakenham pools were installed as part of a new build rather than added to an established home, which creates a specific and very common compliance pattern: temporary construction-phase fencing that was adequate to secure the site during the build, but was never formally upgraded to a permanent compliant barrier once the family moved in and landscaping was completed.
@@ -22,9 +22,9 @@ Every pool and spa in Pakenham needs to be listed on the Cardinia Pool and Spa R
 
 The dominant issue in Pakenham is exactly the pattern above: builder-grade or temporary fencing still standing well after a home is complete and the family has moved in. We also see newly landscaped yards where a garden bed, retaining edge or storage area has been positioned directly against the barrier, encroaching on the required non-climbable clearance. Around one in three Melbourne barriers fail their first inspection, and in Pakenham, incomplete transitions from temporary to permanent fencing is consistently the leading cause.
 
-## Booking your inspection in Pakenham
+## Getting an inspection in Pakenham
 
-The fee is $240 flat, and if your barrier doesn't pass initially, your first re-inspection once a permanent barrier is installed is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Cardinia Shire Council, and we send reminders covering that deadline and your four-year renewal. Pakenham bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Pakenham, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Cardinia Shire Council, and we send reminders for that deadline and your four-year renewal.
 
 ## If you're still finishing landscaping
 

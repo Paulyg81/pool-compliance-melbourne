@@ -5,7 +5,7 @@ council: "Yarra Ranges Council"
 councilRegisterName: "Yarra Ranges Pool and Spa Register"
 postcode: "3136"
 metaTitle: "Pool Inspections Croydon | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Croydon. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Croydon. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Croydon sits right at the foothills of the Dandenong Ranges, and that position gives the suburb a distinctly bushier, more sloped character than most of Melbourne's eastern suburbs closer to the city. Blocks here are often larger and more irregular in shape than a standard suburban lot, with established gardens that lean toward native bushland planting rather than formal landscaping. Pools built into this terrain frequently involve retaining walls, split levels or elevated positioning to work with the natural slope, which adds genuine complexity to how the barrier needs to be assessed as a complete system.
@@ -22,9 +22,9 @@ Every pool and spa in Croydon needs to be listed on the Yarra Ranges Pool and Sp
 
 The terrain-driven issues are the most common ones we record in Croydon: retaining walls that don't meet the required height on the pool side, split-level barrier transitions where a change in height or material isn't consistent with the rest of the fence line, and established bushland-style gardens where native shrubs have grown into the non-climbable zone over time. Around one in three Melbourne barriers fail their first inspection, and Croydon's sloped, bush-fringe blocks make terrain a consistently recurring factor.
 
-## Booking your inspection in Croydon
+## Getting an inspection in Croydon
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. A BPC-registered inspector completes the visit, and a Form 23 Certificate of Barrier Compliance is issued on the day for a pass. You then have 30 days to lodge the certificate with Yarra Ranges Council, and we send reminders for that deadline and your four-year renewal. Croydon bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Croydon, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Yarra Ranges Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Working with your existing landscaping, not against it
 

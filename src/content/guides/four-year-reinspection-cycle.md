@@ -4,6 +4,7 @@ h1: "The Four-Year Pool Re-Inspection Cycle in Victoria, Explained"
 metaTitle: "4-Year Pool Reinspection Cycle Victoria | Guide"
 metaDescription: "Every pool and spa barrier in Victoria needs re-certification every four years. Here's how the cycle works, why it exists, and how to stay ahead of it."
 publishDate: 2025-03-03
+updatedDate: 2026-12-08
 relatedServices: ["re-inspection", "form-23-certificate"]
 ---
 
@@ -28,7 +29,7 @@ This applies uniformly — there's no exemption for a barrier that clearly hasn'
 
 ## What happens if your certificate lapses
 
-If your four-year certificate lapses without a new inspection, your pool or spa effectively falls out of compliance in council's records, even if the physical barrier hasn't changed at all. Councils actively monitor registration and certification status, and a lapsed certificate can trigger a compliance notice or follow-up correspondence. Non-compliance penalties for Victorian pool and spa owners can exceed $1,600, which is a considerable cost compared to the $240 flat fee for a standard re-inspection.
+If your four-year certificate lapses without a new inspection, your pool or spa effectively falls out of compliance in council's records, even if the physical barrier hasn't changed at all. Councils actively monitor registration and certification status, and a lapsed certificate can trigger a compliance notice or follow-up correspondence. Non-compliance penalties for Victorian pool and spa owners can exceed $1,600, which is a considerable cost compared to a routine inspection.
 
 Beyond the direct penalty risk, a lapsed certificate can also complicate selling a property. Vendors are required to provide a valid Certificate of Barrier Compliance as part of selling a home with a pool or spa, and discovering that your certificate expired months ago — partway through a sale campaign — is a stressful and entirely avoidable situation.
 

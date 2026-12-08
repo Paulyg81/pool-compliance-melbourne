@@ -5,7 +5,7 @@ import QuoteForm from "../../components/QuoteForm.astro";
 import FAQ from "../../components/FAQ.astro";
 import CTA from "../../components/CTA.astro";
 import { serviceSchema } from "../../lib/schema";
-import { SITE_URL, PRICE, SUBURBS, SERVICES, GUARANTEE_SHORT, GUARANTEE_FULL } from "../../config";
+import { SITE_URL, SUBURBS, SERVICES, PRICING_NOTE } from "../../config";
 
 const service = SERVICES.find((s) => s.slug === "pool-barrier-inspection")!;
 const url = `${SITE_URL}/services/${service.slug}/`;
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "What if I've never had my pool inspected before?",
     answer:
-      "That's a very common starting point. We'll confirm your pool is registered with your local council, then book your first inspection. If it's not yet registered, we can point you to the right process before the visit.",
+      "That's a very common starting point. Your inspector can confirm whether your pool is registered with your local council before arranging your first inspection. If it's not yet registered, we can point you to the right process before the visit.",
   },
   {
     question: "Is the inspector actually qualified to issue a Form 23?",
@@ -90,8 +90,8 @@ const faqs = [
     </div>
 
     <CTA
-      heading={`Book your pool barrier inspection — ${PRICE} flat`}
-      subtext={`BPC-registered inspector, Form 23 on the spot if you pass. ${GUARANTEE_SHORT} if you don't.`}
+      heading="Get connected with a pool barrier inspector"
+      subtext="Independent, BPC-registered inspector, Form 23 on the spot if you pass. Free, no-obligation quote."
     />
 
     <div class="prose-content max-w-3xl">
@@ -103,15 +103,14 @@ const faqs = [
         too, so your next renewal doesn't sneak up on you.
       </p>
       <p>
-        If your barrier doesn't pass, you'll get a clear, specific list of what needs fixing. {GUARANTEE_FULL} Read
+        If your barrier doesn't pass, you'll get a clear, specific list of what needs fixing before a re-inspection. Read
         more in our <a href="/services/re-inspection/">re-inspection guide</a>.
       </p>
 
       <h2>Pricing</h2>
       <p>
-        The fee is {PRICE} flat for a standard residential pool barrier inspection, covering the inspection itself,
-        your Form 23 on a pass, and one free re-inspection if needed. See the full breakdown, including what other
-        providers commonly charge as extras, on our <a href="/pricing/">pricing page</a>.
+        {PRICING_NOTE} See our <a href="/pricing/">pricing page</a> for what affects the cost and what to ask your
+        inspector.
       </p>
 
       <h2>Related guides</h2>
@@ -122,7 +121,7 @@ const faqs = [
       </ul>
 
       <h2>Available across Melbourne</h2>
-      <p>We dispatch pool barrier inspectors across the metro area, including:</p>
+      <p>We connect owners with pool barrier inspectors across the metro area, including:</p>
       <ul class="columns-2 sm:columns-3">
         {linkedSuburbs.map((s) => (
           <li><a href={`/locations/${s.slug}/`}>Pool inspections {s.name}</a></li>

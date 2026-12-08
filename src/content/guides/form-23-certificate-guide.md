@@ -4,6 +4,7 @@ h1: "Form 23 Certificate of Barrier Compliance: The Complete Guide"
 metaTitle: "Form 23 Certificate Guide | Pool Compliance Melbourne"
 metaDescription: "What a Form 23 is, who can issue one, what it covers, and what happens after you get it. A plain-English guide for Victorian pool and spa owners."
 publishDate: 2025-02-10
+updatedDate: 2026-12-08
 relatedServices: ["form-23-certificate", "pool-barrier-inspection"]
 ---
 
@@ -35,7 +36,7 @@ Once lodged, the certificate is valid for four years. After that, you'll need a 
 
 ## What happens if your barrier doesn't pass?
 
-Around one in three barriers fail their first inspection, so if yours doesn't pass, you're in very ordinary company. The inspector will provide a clear list of what needs to be fixed — usually specific, actionable items like "gate hinge needs adjustment to self-close from 90 degrees" or "pot plants within 900mm of the fence need to be relocated" rather than vague generalities. Once those items are addressed, a re-inspection confirms the fix and the Form 23 is then issued. With Pool Compliance Melbourne, that first follow-up re-inspection is included free provided it's booked within 60 days of the original visit — further re-inspections after that are charged at $90 each.
+Around one in three barriers fail their first inspection, so if yours doesn't pass, you're in very ordinary company. The inspector will provide a clear list of what needs to be fixed — usually specific, actionable items like "gate hinge needs adjustment to self-close from 90 degrees" or "pot plants within 900mm of the fence need to be relocated" rather than vague generalities. Once those items are addressed, a re-inspection confirms the fix and the Form 23 is then issued. Re-inspection fees are set by your inspector, so it's worth asking about them when you get your original quote.
 
 ## Who needs a Form 23, and when?
 
@@ -48,7 +49,7 @@ A few common situations trigger the need for a Form 23:
 
 ## Booking a Form 23 inspection
 
-The process itself is straightforward: book an inspection, have a BPC-registered inspector assess your barrier (typically within 48 hours of booking), and receive your Form 23 on the day if everything passes. Pool Compliance Melbourne is a booking service — we arrange the inspection with an independent, BPC-registered pool safety inspector on your behalf, at a flat $240 fee that includes your first re-inspection free if your barrier doesn't pass the first time and it's booked within 60 days.
+The process itself is straightforward: arrange an inspection, have a BPC-registered inspector assess your barrier, and receive your Form 23 on the day if everything passes. Pool Compliance Melbourne is a referral service. We connect you with an independent, BPC-registered pool safety inspector, who quotes you directly and handles scheduling, pricing and the Form 23 with you. Requesting a quote is free and there's no obligation.
 
 ## Frequently asked questions about Form 23
 

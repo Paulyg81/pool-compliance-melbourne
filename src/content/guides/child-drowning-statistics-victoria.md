@@ -4,6 +4,7 @@ h1: "Why Pool Barriers Matter: The Safety Case for Compliance in Victoria"
 metaTitle: "Why Pool Barriers Matter | Child Safety Victoria"
 metaDescription: "Pool barrier laws exist for a specific safety reason. Why young children are most at risk, and why a compliant fence is a key layer of protection."
 publishDate: 2026-08-06
+updatedDate: 2026-12-08
 relatedServices: ["pool-barrier-inspection", "form-23-certificate"]
 ---
 
@@ -37,9 +38,9 @@ None of this is meant to be alarming — it's meant to explain why the process i
 
 Pool barrier requirements in Victoria, and across Australia generally, have been progressively refined rather than fixed once and left alone. Standards have been tightened over the decades as understanding of exactly how young children interact with barriers has improved — which is part of why an older barrier that met the rules when it was built decades ago can genuinely fall short of what's required today. This isn't a case of rules changing arbitrarily; it reflects an ongoing, evidence-informed process of closing gaps that earlier, more general standards didn't fully anticipate. It's also the reason a barrier can't simply be "grandfathered in" indefinitely — the four-year cycle exists precisely so that older barriers eventually get assessed against current, better-understood requirements rather than being permanently exempt because they predate them.
 
-## The role of a booking service in this
+## The role of a referral service in this
 
-As a booking service rather than the inspection company itself, our role in this safety picture is a practical one: making it as easy as possible for owners to get a proper, independent assessment done, rather than letting compliance slip because organising an inspection feels like a hassle. The inspectors we dispatch are the ones making the actual safety judgement on your barrier; what we focus on is removing the friction — one phone call, a flat fee, a fast turnaround — so that the barrier standard's protective purpose actually gets checked on schedule, rather than deferred indefinitely because it felt like an inconvenient errand.
+As a referral service rather than the inspection company itself, our role in this safety picture is a practical one: making it as easy as possible for owners to get a proper, independent assessment done, rather than letting compliance slip because organising an inspection feels like a hassle. The independent inspectors we connect you with are the ones making the actual safety judgement on your barrier; what we focus on is removing the friction — one short enquiry and a free, no-obligation quote — so that the barrier standard's protective purpose actually gets checked on schedule, rather than deferred indefinitely because it felt like an inconvenient errand.
 
 ## Frequently asked questions
 

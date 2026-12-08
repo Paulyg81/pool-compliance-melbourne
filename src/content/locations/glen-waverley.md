@@ -5,7 +5,7 @@ council: "Monash City Council"
 councilRegisterName: "Monash Swimming Pool and Spa Register"
 postcode: "3150"
 metaTitle: "Pool Inspections Glen Waverley | Form 23 Certificates"
-metaDescription: "BPC-registered pool barrier inspections in Glen Waverley. $240 flat, Form 23 on pass, one free re-inspection. Local scheduling within 48 hours."
+metaDescription: "BPC-registered pool barrier inspections in Glen Waverley. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
 ---
 
 Glen Waverley's larger family blocks have long made it one of the more pool-dense suburbs in Melbourne's east, and the suburb's popularity with renovating owners adds a specific compliance wrinkle we see again and again. A pool resurfacing, a new deck, updated landscaping or a kitchen-to-outdoor-living renovation are all common projects here — and it's very common for none of them to trigger a check of whether the existing pool fence and gate still meet the barrier standard once the work is finished. A new deck built right up to the fence line, or landscaping that changes the ground level around the barrier, can undo compliance that existed for years without anyone realising until an inspection flags it.
@@ -22,9 +22,9 @@ All pools and spas in Glen Waverley need to appear on the Monash Swimming Pool a
 
 The clearest pattern in Glen Waverley is renovation-related non-compliance: new decking, paving or garden beds built up against the barrier after the original fence was certified, effectively reducing its height or creating a climbing aid where there wasn't one before. We also see storage of pool equipment, outdoor furniture or renovation materials temporarily stacked within the non-climbable zone during works and never moved back afterward. Across Melbourne, close to one in three barriers fail on the first visit, and in Glen Waverley renovation activity is consistently the leading cause.
 
-## Booking your inspection in Glen Waverley
+## Getting an inspection in Glen Waverley
 
-The fee is $240 flat, and if issues are found, your first re-inspection once they're corrected is included free, provided it's booked within 60 days. Further re-inspections after that are $90 each. Every inspection is carried out by an independent, BPC-registered inspector, and a Form 23 Certificate of Barrier Compliance is issued on the day if your barrier passes. You then have 30 days to lodge the certificate with Monash City Council, and we send reminders so that deadline — and your four-year renewal — don't get missed. Glen Waverley bookings are typically scheduled within 48 hours.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Glen Waverley, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Monash City Council, and we send reminders for that deadline and your four-year renewal.
 
 ## Other services available in Glen Waverley
 

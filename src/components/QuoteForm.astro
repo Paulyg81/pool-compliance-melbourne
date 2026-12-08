@@ -8,8 +8,8 @@ export interface Props {
 }
 const {
   suburb,
-  heading = "Get a free, no-obligation quote",
-  subtext = "Tell us a bit about your pool or spa and we'll call you back to lock in a time.",
+  heading = "Get connected with a local inspector",
+  subtext = "Tell us a bit about your pool or spa and we'll put you in touch with an independent, BPC-registered inspector who will quote and arrange a time directly with you.",
 } = Astro.props;
 ---
 <div id="quote-form" class="scroll-mt-24 rounded-2xl border border-navy-100 bg-white shadow-sm p-6 md:p-8">
@@ -90,7 +90,7 @@ const {
         type="submit"
         class="w-full rounded-lg bg-accent-500 hover:bg-accent-600 disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold px-6 py-3.5 transition-colors"
       >
-        Get a free quote
+        Get My Free Quote
       </button>
     </div>
 
@@ -115,7 +115,7 @@ const {
       payload.page = window.location.href;
       payload.submittedAt = new Date().toISOString();
 
-      const originalLabel = button.textContent ?? "Get a free quote";
+      const originalLabel = button.textContent ?? "Get My Free Quote";
       button.disabled = true;
       button.textContent = "Sending...";
       status.textContent = "";
@@ -131,10 +131,10 @@ const {
         if (!response.ok) throw new Error("Request failed");
 
         form.reset();
-        status.textContent = "Thanks — we've received your details and will call you shortly to confirm a time.";
+        status.textContent = "Thanks — we've received your details. A local BPC-registered inspector will be in touch shortly.";
         status.classList.add("text-green-700", "font-medium");
       } catch (error) {
-        status.textContent = "Something went wrong sending your request. Please call us instead — we're standing by.";
+        status.textContent = "Something went wrong sending your request. Please try again in a moment.";
         status.classList.add("text-red-700", "font-medium");
       } finally {
         button.disabled = false;
