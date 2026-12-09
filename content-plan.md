@@ -10,7 +10,7 @@ duplicates a topic and always has a clear next batch to pull from.
 any newly-thought-of topic ideas to the bottom of the queue to keep it from running dry,
 then commit, build, and deploy.
 
-## Published (24)
+## Published (26)
 
 - form-23-certificate-guide — 2025-02-10
 - what-fails-pool-inspection — 2025-02-17
@@ -36,15 +36,15 @@ then commit, build, and deploy.
 - pool-fence-material-comparison — 2026-11-29
 - council-pool-inspection-vs-independent-inspector — 2026-12-06
 - new-pool-installation-compliance-checklist — 2026-12-06
+- above-ground-pool-compliance-victoria — 2026-12-09
+- pool-fence-non-climbable-zone-explained — 2026-12-09
 
 ## Queued (next up, in order)
 
-1. **above-ground-pool-compliance-victoria** — dedicated deep dive on above-ground pools specifically (as distinct from portable spas), pool-wall-as-barrier rules, ladder/step access requirements.
-2. **pool-fence-non-climbable-zone-explained** — the non-climbable zone is referenced constantly across the site but has never had its own dedicated deep-dive; strong standalone search intent.
-3. **moving-house-pool-compliance-checklist** — combined angle for someone relocating between two Victorian properties with pools, touching both the selling and buying guides already published.
-4. **rental-property-inspection-cost-who-pays** — landlord vs tenant cost responsibility specifically, expanding beyond the general landlord-pool-compliance-vic guide.
-5. **best-time-to-book-pool-inspection-melbourne** — seasonal booking angle (summer demand, avoiding pre-summer rush, planning around the 4-year renewal ahead of time).
-6. **pool-fence-standards-history-victoria** — brief, factual history of how the barrier standard has evolved, complementing why-pool-barriers-matter without repeating it.
+1. **moving-house-pool-compliance-checklist** — combined angle for someone relocating between two Victorian properties with pools, touching both the selling and buying guides already published.
+2. **rental-property-inspection-cost-who-pays** — landlord vs tenant cost responsibility specifically, expanding beyond the general landlord-pool-compliance-vic guide.
+3. **best-time-to-book-pool-inspection-melbourne** — seasonal booking angle (summer demand, avoiding pre-summer rush, planning around the 4-year renewal ahead of time).
+4. **pool-fence-standards-history-victoria** — brief, factual history of how the barrier standard has evolved, complementing why-pool-barriers-matter without repeating it.
 
 Topped up to 12 on 2026-08-13 — the next run should keep going from here and only
 generate more once this list drops to ~3 again.

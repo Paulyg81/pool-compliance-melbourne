@@ -20,6 +20,13 @@ const { Content } = await render(entry);
 const url = `${SITE_URL}/guides/${entry.id}/`;
 
 const related = SERVICES.filter((s) => relatedServices.includes(s.slug));
+const relatedGuides = (await getCollection("guides"))
+  .filter((g) => g.id !== entry.id)
+  .map((g) => ({ g, score: g.data.relatedServices.filter((r) => relatedServices.includes(r)).length }))
+  .filter((x) => x.score > 0)
+  .sort((a, b) => b.score - a.score || b.g.data.publishDate.getTime() - a.g.data.publishDate.getTime())
+  .slice(0, 4)
+  .map((x) => x.g);
 
 const schema = articleSchema({
   title,
@@ -50,6 +57,18 @@ const formattedDate = publishDate.toLocaleDateString("en-AU", { year: "numeric",
             <li><a href={`/services/${s.slug}/`}>{s.name}</a></li>
           ))}
         </ul>
+      </div>
+    )}
+
+    {relatedGuides.length > 0 && (
+      <div class="prose-content">
+        <h2>Related guides</h2>
+        <ul>
+          {relatedGuides.map((g) => (
+            <li><a href={`/guides/${g.id}/`}>{g.data.title}</a></li>
+          ))}
+        </ul>
+        <p>Looking for local council rules? See our <a href="/locations/">Melbourne service areas by council and suburb</a>.</p>
       </div>
     )}
 

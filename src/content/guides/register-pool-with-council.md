@@ -22,7 +22,7 @@ There's a common misconception that small portable spas or older pools are someh
 
 ## Where to register
 
-Registration is handled by your local council, not by a state-wide body — so the exact process, and the register your pool ends up on, depends on where the property is located. Melbourne councils each maintain their own swimming pool and spa register: for example, Bayside City Council maintains the Bayside Register of Swimming Pools and Spas, Glen Eira City Council maintains the Glen Eira Pool and Spa Register, and so on for each municipality. If you're unsure which council area your property falls under, your rates notice or a quick search of your council's website will confirm it.
+Registration is handled by your local council, not by a state-wide body — so the exact process, and the register your pool ends up on, depends on where the property is located. Melbourne councils each maintain their own swimming pool and spa register, from Bayside to Glen Eira to Wyndham. If you're unsure which council area your property falls under, your rates notice or a quick search of your council's website will confirm it.
 
 ## What you need to register
 

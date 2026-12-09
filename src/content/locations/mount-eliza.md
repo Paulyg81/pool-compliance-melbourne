@@ -2,7 +2,7 @@
 name: "Mount Eliza"
 region: "Mornington Peninsula"
 council: "Mornington Peninsula Shire"
-councilRegisterName: "Mornington Peninsula Pool and Spa Register"
+councilRegisterName: "Mornington Peninsula pool and spa register"
 postcode: "3930"
 metaTitle: "Pool Inspections Mount Eliza | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Mount Eliza. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -16,16 +16,16 @@ An inspection checks barrier height (minimum 1200mm) across every section, gate 
 
 ## Registering your pool with Mornington Peninsula Shire
 
-Mount Eliza pools and spas are registered on the Mornington Peninsula Pool and Spa Register. Elevated and sloped properties here sometimes have barriers that were custom-built by a fencing specialist to suit the terrain, and it's worth confirming with Mornington Peninsula Shire that registration details reflect the property as it currently stands, particularly if there's been any landscaping work since the pool was last certified. Once certified, your Form 23 is valid for four years, and we track that expiry so a reminder reaches you ahead of your next inspection.
+Mount Eliza pools and spas are registered on the Mornington Peninsula pool and spa register. Elevated and sloped properties here sometimes have barriers that were custom-built by a fencing specialist to suit the terrain, and it's worth confirming with Mornington Peninsula Shire that registration details reflect the property as it currently stands, particularly if there's been any landscaping work since the pool was last certified. Once certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Mount Eliza barriers fail first inspection
 
-The clearest pattern in Mount Eliza is gate self-closing devices affected by wind exposure and elevation, along with boardwalk and split-level barrier transitions where a change in height or material isn't consistent with the rest of the fence line. We also see established coastal gardens with plantings that have grown into the non-climbable zone over time, similar to nearby Black Rock and Beaumaris. Around one in three Melbourne barriers fail their first inspection, and Mount Eliza's elevated, wind-exposed terrain is a consistent contributing factor.
+The clearest pattern in Mount Eliza is gate self-closing devices affected by wind exposure and elevation, along with boardwalk and split-level barrier transitions where a change in height or material isn't consistent with the rest of the fence line. Inspectors also see established coastal gardens with plantings that have grown into the non-climbable zone over time, similar to nearby Black Rock and Beaumaris. Mount Eliza's elevated, wind-exposed terrain is a consistent contributing factor.
 
 ## Getting an inspection in Mount Eliza
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Mount Eliza, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Mornington Peninsula Shire, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Mount Eliza, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Mornington Peninsula Shire. It's worth diarising your four-year renewal date at the same time.
 
 ## Other services available in Mount Eliza
 
-We also provide [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once gate or barrier issues are resolved.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once gate or barrier issues are resolved.

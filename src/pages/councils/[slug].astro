@@ -1,0 +1,108 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import QuoteForm from "../../components/QuoteForm.astro";
+import CTA from "../../components/CTA.astro";
+import FAQ from "../../components/FAQ.astro";
+import { SERVICES } from "../../config";
+import { COUNCILS } from "../../data/councils";
+
+export async function getStaticPaths() {
+  return COUNCILS.map((council) => ({ params: { slug: council.slug }, props: { council } }));
+}
+
+const { council } = Astro.props;
+const suburbs = (await getCollection("locations"))
+  .filter((l) => l.data.council === council.name)
+  .sort((a, b) => a.data.name.localeCompare(b.data.name));
+
+const title = `Pool Inspections ${council.short} | Council Pool Rules`;
+const metaTitle = title.length <= 60 ? title : `Pool Inspections ${council.short}`;
+const description = `Pool and spa barrier compliance in ${council.name}: registration, Form 23 lodgement and the 4-year cycle. Get connected with a local inspector.`;
+
+const faqs = [
+  {
+    question: `Do I need to register my pool with ${council.name}?`,
+    answer: `Yes. Every pool and spa in Victoria that can hold more than 300mm of water must be registered with the local council, and ${council.name} keeps the register for properties in ${council.short}. That includes above-ground pools, portable spas and pools on rental properties.`,
+  },
+  {
+    question: `How often do ${council.short} pool barriers need a certificate?`,
+    answer: `A certificate of barrier compliance (Form 23) must be lodged with council every four years. When a certificate is issued, you have 30 days to lodge it with ${council.name}.`,
+  },
+  {
+    question: "What happens if my barrier fails?",
+    answer: `Your inspector gives you a list of what needs fixing. Once the work is done, a re-inspection confirms compliance and the Form 23 can be issued. Fix the issues promptly: a barrier left non-compliant can end up with ${council.name}, which can take enforcement action.`,
+  },
+  {
+    question: "Does Pool Compliance Melbourne do the inspection?",
+    answer: "No. We connect you with an independent, BPC-registered inspector who covers your area. The inspector quotes, books and issues the certificate directly with you.",
+  },
+];
+---
+<Layout
+  title={metaTitle}
+  description={description}
+  path={`/councils/${council.slug}/`}
+>
+  <Breadcrumbs items={[{ name: "Locations", path: "/locations/" }, { name: council.name, path: `/councils/${council.slug}/` }]} />
+
+  <div class="mx-auto max-w-6xl px-4 py-10">
+    <h1 class="text-3xl md:text-4xl font-extrabold text-navy-900 mb-4 max-w-3xl">
+      Pool Barrier Inspections in {council.name}
+    </h1>
+    <p class="text-lg text-navy-600 max-w-3xl mb-8">
+      Registration, Form 23 certificates and local inspectors for pool and spa owners in {council.area}.
+    </p>
+
+    <div class="prose-content max-w-3xl">
+      <h2>Pools and barriers in {council.short}</h2>
+      {council.intro.map((p) => <p>{p}</p>)}
+
+      <h2>What {council.name} requires</h2>
+      <ol>
+        <li><strong>Register the pool or spa</strong> with {council.name}. This applies to every pool and spa that can hold more than 300mm of water, including above-ground pools and portable spas. See our <a href="/guides/register-pool-with-council/">guide to registering with council</a>.</li>
+        <li><strong>Get the barrier inspected</strong> by a BPC-registered pool safety inspector or a registered building surveyor.</li>
+        <li><strong>Lodge the certificate.</strong> If the barrier passes, the inspector issues a Form 23 Certificate of Barrier Compliance, which you lodge with council within 30 days. Read more about <a href="/guides/form-23-certificate-guide/">the Form 23</a>.</li>
+        <li><strong>Repeat every four years.</strong> A new certificate is due every four years. See <a href="/guides/four-year-reinspection-cycle/">how the four-year cycle works</a>.</li>
+      </ol>
+      <p>
+        If the barrier doesn't pass, you'll get a list of what to fix before a <a href="/services/re-inspection/">re-inspection</a>.
+        Our guide to <a href="/guides/what-fails-pool-inspection/">what fails a pool inspection</a> covers the usual problems and how to fix them first.
+        Councils can follow up on pools that are unregistered or have no current certificate, and penalties can exceed $1,600.
+      </p>
+    </div>
+
+    {suburbs.length > 0 && (
+      <div class="prose-content max-w-3xl">
+        <h2>{council.short} suburbs we cover</h2>
+        <p>Each suburb page covers local barrier issues and how to get connected with an inspector.</p>
+        <ul>
+          {suburbs.map((s) => (
+            <li><a href={`/locations/${s.id}/`}>Pool inspections in {s.data.name}</a></li>
+          ))}
+        </ul>
+        <p>Not listed? Send a quote request below with your suburb and we will find an inspector who covers it.</p>
+      </div>
+    )}
+
+    <CTA heading={`Get connected with a ${council.short} pool inspector`} />
+
+    <div class="prose-content max-w-3xl">
+      <h2>Services available in {council.short}</h2>
+      <ul>
+        {SERVICES.map((s) => (
+          <li><a href={`/services/${s.slug}/`}>{s.name}</a></li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="max-w-3xl">
+      <FAQ faqs={faqs} />
+    </div>
+
+    <div id="quote-form" class="max-w-3xl mx-auto my-12">
+      <QuoteForm heading={`Get a free quote in ${council.short}`} />
+    </div>
+  </div>
+</Layout>

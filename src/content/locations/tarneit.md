@@ -2,7 +2,7 @@
 name: "Tarneit"
 region: "Wyndham"
 council: "Wyndham City Council"
-councilRegisterName: "Wyndham Pool and Spa Register"
+councilRegisterName: "Wyndham pool and spa register"
 postcode: "3029"
 metaTitle: "Pool Inspections Tarneit | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Tarneit. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -16,16 +16,16 @@ An inspection checks fence and gate height (minimum 1200mm), gate self-closing a
 
 ## Registering your pool with Wyndham City Council
 
-Tarneit pools and spas — including compact plunge pools and portable spas — are registered on the Wyndham Pool and Spa Register. As in neighbouring Point Cook, registration applies based on water depth rather than pool size, so even a small plunge pool holding more than 300mm of water needs to be registered and barrier-compliant. Once registered and certified, your Form 23 is valid for four years, and we track that date so a reminder reaches you well ahead of your next required inspection.
+Tarneit pools and spas — including compact plunge pools and portable spas — are registered on the Wyndham pool and spa register. As in neighbouring Point Cook, registration applies based on water depth rather than pool size, so even a small plunge pool holding more than 300mm of water needs to be registered and barrier-compliant. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Tarneit barriers fail first inspection
 
-The leading issue in Tarneit is side-yard access gates that have been propped open or had their self-closing mechanism disabled for everyday convenience, since these gates often double as general access routes rather than being used solely for the pool. We also see compact plunge pools where outdoor furniture or storage, positioned out of necessity on a smaller block, ends up within the non-climbable zone simply because there's limited alternative space. Around one in three Melbourne barriers fail their first inspection, and in Tarneit, dual-purpose access gates are consistently the most common cause.
+The leading issue in Tarneit is side-yard access gates that have been propped open or had their self-closing mechanism disabled for everyday convenience, since these gates often double as general access routes rather than being used solely for the pool. Inspectors also see compact plunge pools where outdoor furniture or storage, positioned out of necessity on a smaller block, ends up within the non-climbable zone simply because there's limited alternative space. In Tarneit, dual-purpose access gates are consistently the most common cause.
 
 ## Getting an inspection in Tarneit
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Tarneit, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Wyndham City Council, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Tarneit, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Wyndham City Council. It's worth diarising your four-year renewal date at the same time.
 
 ## Other services available in Tarneit
 
-We also handle [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once gate issues are fixed.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once gate issues are fixed.

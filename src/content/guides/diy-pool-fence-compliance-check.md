@@ -8,7 +8,7 @@ updatedDate: 2026-12-08
 relatedServices: ["pool-barrier-inspection", "what-fails-pool-inspection"]
 ---
 
-Roughly one in three pool barriers fail their first inspection in Victoria, and most of those failures come down to a handful of recurring, fixable issues — not major structural problems. Walking your own barrier before booking an inspection won't catch everything an inspector would (some issues genuinely need measuring equipment and trained judgement), but a methodical self-check can catch the most common causes of a first-time fail and save you a re-inspection. This guide walks through the process section by section, in more depth than a quick checklist.
+Plenty of pool barriers fail their first inspection in Victoria, and most of those failures come down to a handful of recurring, fixable issues — not major structural problems. Walking your own barrier before booking an inspection won't catch everything an inspector would (some issues genuinely need measuring equipment and trained judgement), but a methodical self-check can catch the most common causes of a first-time fail and save you a re-inspection. This guide walks through the process section by section, in more depth than a quick checklist.
 
 ## What you'll need
 

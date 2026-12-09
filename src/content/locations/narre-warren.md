@@ -2,7 +2,7 @@
 name: "Narre Warren"
 region: "Casey"
 council: "City of Casey"
-councilRegisterName: "Casey Swimming Pool and Spa Register"
+councilRegisterName: "Casey pool and spa register"
 postcode: "3805"
 metaTitle: "Pool Inspections Narre Warren | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Narre Warren. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -12,20 +12,20 @@ Narre Warren's family-oriented estates have a genuinely high density of above-gr
 
 ## What a Narre Warren pool barrier inspection covers
 
-An inspection assesses the full barrier system — whether that's a conventional fence, the pool wall itself for an above-ground installation, or a combination of both — against the required height (minimum 1200mm), gate self-closing and self-latching function, gaps under the barrier, and the non-climbable zone around its outside face. For above-ground pools in Narre Warren, we specifically check whether external ladders or steps are removable or lockable when the pool isn't in use, since a permanently accessible ladder effectively creates a climbing point that defeats the pool wall's role as a barrier.
+An inspection assesses the full barrier system — whether that's a conventional fence, the pool wall itself for an above-ground installation, or a combination of both — against the required height (minimum 1200mm), gate self-closing and self-latching function, gaps under the barrier, and the non-climbable zone around its outside face. For above-ground pools in Narre Warren, inspectors specifically check whether external ladders or steps are removable or lockable when the pool isn't in use, since a permanently accessible ladder effectively creates a climbing point that defeats the pool wall's role as a barrier.
 
 ## Registering your pool with City of Casey
 
-Narre Warren pools and spas — including above-ground and plunge pools — are registered on the Casey Swimming Pool and Spa Register. It's a common misconception that smaller or above-ground pools are exempt from registration; in Victoria, the requirement applies based on water depth, not pool type or permanence, so a portable pool holding more than 300mm of water still needs to be registered and barrier-compliant. Once registered and certified, your Form 23 is valid for four years, and we track that date so you receive a reminder ahead of your next inspection.
+Narre Warren pools and spas — including above-ground and plunge pools — are registered on the Casey pool and spa register. It's a common misconception that smaller or above-ground pools are exempt from registration; in Victoria, the requirement applies based on water depth, not pool type or permanence, so a portable pool holding more than 300mm of water still needs to be registered and barrier-compliant. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Narre Warren barriers fail first inspection
 
-The most common issue in Narre Warren is above-ground pools with a fixed, non-removable ladder or set of steps providing constant access over the pool wall — turning what should be a compliant barrier into an easy climb for a small child. We also see plunge pools and small spas on newer estate blocks where side-yard access gates don't self-close reliably, often because they were installed as a low-cost afterthought rather than as part of the pool's original barrier design. Roughly one in three Melbourne inspections fail first time, and in Narre Warren, above-ground pool access points are consistently the leading cause.
+The most common issue in Narre Warren is above-ground pools with a fixed, non-removable ladder or set of steps providing constant access over the pool wall — turning what should be a compliant barrier into an easy climb for a small child. Inspectors also see plunge pools and small spas on newer estate blocks where side-yard access gates don't self-close reliably, often because they were installed as a low-cost afterthought rather than as part of the pool's original barrier design. In Narre Warren, above-ground pool access points are consistently the leading cause.
 
 ## Getting an inspection in Narre Warren
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Narre Warren, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with City of Casey, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Narre Warren, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with City of Casey. It's worth diarising your four-year renewal date at the same time.
 
 ## Other services available in Narre Warren
 
-We also offer [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once ladder or gate issues are fixed.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once ladder or gate issues are fixed.

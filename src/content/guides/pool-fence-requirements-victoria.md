@@ -58,7 +58,7 @@ Because gate self-closing and self-latching failure is the single most common re
 
 ## What this means in practice
 
-Because the barrier is assessed as a complete system, a property can have an excellent, well-built fence and still fail an inspection over something that seems minor — a gate that doesn't quite self-latch, or a pot plant positioned a little too close to the fence line. This is normal, not a sign of a poorly built barrier, and it's why roughly one in three barriers fail their first inspection. The fixes are usually straightforward once identified.
+Because the barrier is assessed as a complete system, a property can have an excellent, well-built fence and still fail an inspection over something that seems minor — a gate that doesn't quite self-latch, or a pot plant positioned a little too close to the fence line. This is normal, not a sign of a poorly built barrier, and it's why first-inspection fails are so common. The fixes are usually straightforward once identified.
 
 ## Frequently asked questions
 

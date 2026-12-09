@@ -51,7 +51,7 @@ A few patterns show up repeatedly:
 
 ## What to do if you're unsure about your own property
 
-If you're not certain whether your pool or spa is currently registered, the most reliable path is checking directly with your local council rather than guessing. Each Victorian council maintains its own register — for example, the Bayside Register of Swimming Pools and Spas, or the Wyndham Pool and Spa Register — and can confirm your property's status. If it turns out registration is missing, the next step is straightforward: register the pool, then book a barrier inspection to bring the compliance picture fully up to date.
+If you're not certain whether your pool or spa is currently registered, the most reliable path is checking directly with your local council rather than guessing. Each Victorian council maintains its own register — for example, Bayside's register or Wyndham's — and can confirm your property's status. If it turns out registration is missing, the next step is straightforward: register the pool, then book a barrier inspection to bring the compliance picture fully up to date.
 
 ## Does this vary a lot between councils?
 

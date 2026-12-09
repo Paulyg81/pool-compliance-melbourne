@@ -2,7 +2,7 @@
 name: "Keilor"
 region: "Brimbank"
 council: "Brimbank City Council"
-councilRegisterName: "Brimbank Pool and Spa Register"
+councilRegisterName: "Brimbank pool and spa register"
 postcode: "3036"
 metaTitle: "Pool Inspections Keilor | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Keilor. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -12,19 +12,19 @@ Keilor's position along the Maribyrnong River gives it one of the more distincti
 
 ## What a Keilor pool barrier inspection covers
 
-An inspection checks fence and gate height (minimum 1200mm), gaps under and within the barrier, the non-climbable zone around its outer face, and whether every gate self-closes and self-latches reliably. On Keilor's larger, older riverside-adjacent properties, we often assess longer boundary runs with multiple access points, checking that secondary and service gates meet exactly the same standard as the main pool gate. On standard suburban blocks in the surrounding streets, the checks are more typical of any established Melbourne suburb — barrier height, gap sizes and gate hardware condition.
+An inspection checks fence and gate height (minimum 1200mm), gaps under and within the barrier, the non-climbable zone around its outer face, and whether every gate self-closes and self-latches reliably. On Keilor's larger, older riverside-adjacent properties, inspectors often assess longer boundary runs with multiple access points, checking that secondary and service gates meet exactly the same standard as the main pool gate. On standard suburban blocks in the surrounding streets, the checks are more typical of any established Melbourne suburb — barrier height, gap sizes and gate hardware condition.
 
 ## Registering your pool with Brimbank City Council
 
-Every pool and spa in Keilor needs to be listed on the Brimbank Pool and Spa Register. Given the suburb's mix of older, larger established properties and more standard surrounding development, it's worth confirming registration status with Brimbank City Council if you're at all unsure — older rural-residential-style properties near the river sometimes predate formal registration requirements by a considerable margin. Once registered and certified, your Form 23 is valid for four years, and we track that expiry so a reminder reaches you ahead of your next required inspection.
+Every pool and spa in Keilor needs to be listed on the Brimbank pool and spa register. Given the suburb's mix of older, larger established properties and more standard surrounding development, it's worth confirming registration status with Brimbank City Council if you're at all unsure — older rural-residential-style properties near the river sometimes predate formal registration requirements by a considerable margin. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Keilor barriers fail first inspection
 
-On larger, older Keilor properties, secondary gates along longer boundary runs that have been propped open or left without proper self-closing hardware are the most common issue. On standard suburban blocks, ageing fencing and gate hardware typical of an established Melbourne street are the more usual cause. Around one in three Melbourne barriers fail their first inspection, and in Keilor, which pattern applies tends to depend heavily on how large and how old the specific property is.
+On larger, older Keilor properties, secondary gates along longer boundary runs that have been propped open or left without proper self-closing hardware are the most common issue. On standard suburban blocks, ageing fencing and gate hardware typical of an established Melbourne street are the more usual cause. In Keilor, which pattern applies tends to depend heavily on how large and how old the specific property is.
 
 ## Getting an inspection in Keilor
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Keilor, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Brimbank City Council, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Keilor, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Brimbank City Council. It's worth diarising your four-year renewal date at the same time.
 
 ## River-adjacent properties and ground conditions
 
@@ -32,4 +32,4 @@ Properties closer to the Maribyrnong River flats can experience more ground move
 
 ## Other services available in Keilor
 
-We also offer [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once identified issues have been resolved.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once identified issues have been resolved.

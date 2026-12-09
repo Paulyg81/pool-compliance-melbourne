@@ -2,7 +2,7 @@
 name: "Croydon"
 region: "Yarra Ranges"
 council: "Yarra Ranges Council"
-councilRegisterName: "Yarra Ranges Pool and Spa Register"
+councilRegisterName: "Yarra Ranges pool and spa register"
 postcode: "3136"
 metaTitle: "Pool Inspections Croydon | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Croydon. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -16,15 +16,15 @@ An inspection checks fence and gate height (minimum 1200mm) across every section
 
 ## Registering your pool with Yarra Ranges Council
 
-Every pool and spa in Croydon needs to be listed on the Yarra Ranges Pool and Spa Register. Given the suburb's larger, often irregularly shaped blocks, it's worth confirming registration details accurately reflect your property, particularly if the pool was custom-built by a specialist to suit sloped terrain rather than installed as a standard package. Once registered and certified, your Form 23 is valid for four years, and we track that expiry so a reminder reaches you ahead of your next required inspection.
+Every pool and spa in Croydon needs to be listed on the Yarra Ranges pool and spa register. Given the suburb's larger, often irregularly shaped blocks, it's worth confirming registration details accurately reflect your property, particularly if the pool was custom-built by a specialist to suit sloped terrain rather than installed as a standard package. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Croydon barriers fail first inspection
 
-The terrain-driven issues are the most common ones we record in Croydon: retaining walls that don't meet the required height on the pool side, split-level barrier transitions where a change in height or material isn't consistent with the rest of the fence line, and established bushland-style gardens where native shrubs have grown into the non-climbable zone over time. Around one in three Melbourne barriers fail their first inspection, and Croydon's sloped, bush-fringe blocks make terrain a consistently recurring factor.
+The terrain-driven issues are the most common ones inspectors record in Croydon: retaining walls that don't meet the required height on the pool side, split-level barrier transitions where a change in height or material isn't consistent with the rest of the fence line, and established bushland-style gardens where native shrubs have grown into the non-climbable zone over time. Croydon's sloped, bush-fringe blocks make terrain a consistently recurring factor.
 
 ## Getting an inspection in Croydon
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Croydon, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Yarra Ranges Council, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Croydon, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Yarra Ranges Council. It's worth diarising your four-year renewal date at the same time.
 
 ## Working with your existing landscaping, not against it
 
@@ -32,4 +32,4 @@ Croydon's larger, more naturally landscaped blocks mean a compliant barrier ofte
 
 ## Other services available in Croydon
 
-We also offer [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once terrain-related fixes are complete.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once terrain-related fixes are complete.

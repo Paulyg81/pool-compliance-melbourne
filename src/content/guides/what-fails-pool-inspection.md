@@ -2,13 +2,13 @@
 title: "What Fails a Pool Inspection in Victoria (And How to Fix It)"
 h1: "What Fails a Pool Inspection in Victoria (And How to Fix It)"
 metaTitle: "What Fails a Pool Inspection Victoria | Common Issues"
-metaDescription: "About 1 in 3 pool barriers fail their first Victorian inspection. The most common reasons why, and how to fix each one before your inspector arrives."
+metaDescription: "The most common reasons pool barriers fail a Victorian inspection, and how to fix each one before your inspector arrives."
 publishDate: 2025-02-17
 updatedDate: 2026-12-08
 relatedServices: ["pool-barrier-inspection", "re-inspection"]
 ---
 
-About one in three pool and spa barriers fail their first inspection in Victoria. That figure surprises a lot of owners — most people assume a fence that's been standing for years without issue is fine, and in the everyday sense, it probably is. But the barrier standard is specific and unforgiving about details that don't affect how a fence looks or functions day-to-day, and those details are exactly what an inspector is trained to check. This guide walks through the most common reasons barriers fail, and what's usually involved in fixing each one.
+Plenty of pool and spa barriers fail their first inspection in Victoria. That figure surprises a lot of owners — most people assume a fence that's been standing for years without issue is fine, and in the everyday sense, it probably is. But the barrier standard is specific and unforgiving about details that don't affect how a fence looks or functions day-to-day, and those details are exactly what an inspector is trained to check. This guide walks through the most common reasons barriers fail, and what's usually involved in fixing each one.
 
 ## Gates that don't self-close and self-latch properly
 

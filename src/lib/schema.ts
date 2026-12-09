@@ -8,27 +8,28 @@ import {
 } from "../config";
 import type { Service } from "../config";
 
+// Referral service, not a storefront: described as an Organization (not a
+// LocalBusiness with an address), since we don't inspect or meet customers ourselves.
 export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "Organization",
     "@id": `${SITE_URL}/#business`,
     name: SITE_NAME,
     alternateName: OPERATOR_NAME,
     url: SITE_URL,
+    logo: `${SITE_URL}/favicon.svg`,
     ...(SHOW_PHONE ? { telephone: `+61${PHONE_NUMBER_TEL.replace(/^0/, "")}` } : {}),
-    address: {
-      "@type": "PostalAddress",
-      addressRegion: "VIC",
-      addressCountry: "AU",
-    },
-    areaServed: SUBURBS.map((s) => ({ "@type": "City", name: s.name })),
+    areaServed: [
+      { "@type": "City", name: "Melbourne" },
+      ...SUBURBS.map((s) => ({ "@type": "Place", name: `${s.name}, VIC` })),
+    ],
     description:
       "Referral service connecting Melbourne pool and spa owners with independent, BPC-registered barrier compliance inspectors. Form 23 Certificate of Barrier Compliance issued by the inspector on pass.",
   };
 }
 
-export function serviceSchema(service: Service, url: string) {
+export function serviceSchema(service: Service, url: string, areaName?: string) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -36,15 +37,10 @@ export function serviceSchema(service: Service, url: string) {
     name: service.name,
     description: service.metaDescription,
     url,
-    provider: {
-      "@type": "LocalBusiness",
-      name: SITE_NAME,
-      ...(SHOW_PHONE ? { telephone: `+61${PHONE_NUMBER_TEL.replace(/^0/, "")}` } : {}),
-    },
-    areaServed: {
-      "@type": "State",
-      name: "Victoria",
-    },
+    provider: { "@id": `${SITE_URL}/#business` },
+    areaServed: areaName
+      ? { "@type": "Place", name: `${areaName}, VIC` }
+      : { "@type": "City", name: "Melbourne" },
   };
 }
 

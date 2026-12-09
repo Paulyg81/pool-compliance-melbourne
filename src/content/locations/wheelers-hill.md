@@ -2,7 +2,7 @@
 name: "Wheelers Hill"
 region: "Monash"
 council: "Monash City Council"
-councilRegisterName: "Monash Swimming Pool and Spa Register"
+councilRegisterName: "Monash pool and spa register"
 postcode: "3150"
 metaTitle: "Pool Inspections Wheelers Hill | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Wheelers Hill. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -16,16 +16,16 @@ An inspection checks fence and gate height (minimum 1200mm), gate self-closing a
 
 ## Registering your pool with Monash City Council
 
-Wheelers Hill pools and spas are registered on the Monash Swimming Pool and Spa Register, the same register covering neighbouring Glen Waverley and Mulgrave. If you've bought an established hillside property with a pool already in place, it's worth confirming registration status with Monash City Council, since terraced properties sometimes change layout through renovation without registration details being updated to match. Once certified, your Form 23 is valid for four years, and we track that date so a reminder reaches you ahead of your next inspection.
+Wheelers Hill pools and spas are registered on the Monash pool and spa register, the same register covering neighbouring Glen Waverley and Mulgrave. If you've bought an established hillside property with a pool already in place, it's worth confirming registration status with Monash City Council, since terraced properties sometimes change layout through renovation without registration details being updated to match. Once certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Wheelers Hill barriers fail first inspection
 
-The terrain-driven issues are the most common ones we record here: retaining walls that don't meet the required height on the pool side, side-access gates on sloping paths that don't self-close properly because of the incline, and garden terracing that brings a garden bed or low wall within the non-climbable zone. We also see multi-level decking around pools built into a slope, where a landing or step reduces the effective barrier height at one section even though the rest of the fence line is compliant. Around a third of Melbourne inspections fail first time, and Wheelers Hill's sloping blocks make the terrain itself a recurring factor.
+The terrain-driven issues are the most common ones inspectors record here: retaining walls that don't meet the required height on the pool side, side-access gates on sloping paths that don't self-close properly because of the incline, and garden terracing that brings a garden bed or low wall within the non-climbable zone. Inspectors also see multi-level decking around pools built into a slope, where a landing or step reduces the effective barrier height at one section even though the rest of the fence line is compliant. Around a third of Melbourne inspections fail first time, and Wheelers Hill's sloping blocks make the terrain itself a recurring factor.
 
 ## Getting an inspection in Wheelers Hill
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Wheelers Hill, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Monash City Council, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Wheelers Hill, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Monash City Council. It's worth diarising your four-year renewal date at the same time.
 
 ## Other services available in Wheelers Hill
 
-We also provide [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/), [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once terrain-related fixes are complete.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/), [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once terrain-related fixes are complete.

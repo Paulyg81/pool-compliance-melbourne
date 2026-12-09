@@ -55,7 +55,7 @@ Keep a copy of your fencing supplier's specification sheet, your building permit
 
 ## What happens if the first inspection still finds an issue
 
-Even with careful planning, it's common for a newly built barrier to have at least one issue flagged at the first inspection — roughly one in three barriers fail on their first visit, new installations included, often over something minor like a gate latch needing adjustment or a single landscaping item encroaching on the non-climbable zone. This isn't a sign the planning process failed; it's a normal part of the process, and the included [re-inspection](/services/re-inspection) exists specifically for this reason. The goal of planning ahead isn't to guarantee a flawless first pass — it's to avoid the expensive category of issue, like a fence built at the wrong height or on the wrong footprint, rather than the quick category, like a hinge adjustment.
+Even with careful planning, it's common for a newly built barrier to have at least one issue flagged at the first inspection — new installations fail first visits too, often over something minor like a gate latch needing adjustment or a single landscaping item encroaching on the non-climbable zone. This isn't a sign the planning process failed; it's a normal part of the process, and the included [re-inspection](/services/re-inspection) exists specifically for this reason. The goal of planning ahead isn't to guarantee a flawless first pass — it's to avoid the expensive category of issue, like a fence built at the wrong height or on the wrong footprint, rather than the quick category, like a hinge adjustment.
 
 ## The practical takeaway
 

@@ -5,6 +5,8 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import QuoteForm from "../../components/QuoteForm.astro";
 import CTA from "../../components/CTA.astro";
 import { SITE_URL, SERVICES } from "../../config";
+import { councilByName } from "../../data/councils";
+import { serviceSchema } from "../../lib/schema";
 
 export async function getStaticPaths() {
   const locations = await getCollection("locations");
@@ -18,11 +20,22 @@ const { entry } = Astro.props;
 const { name, metaTitle, metaDescription, council, councilRegisterName, postcode } = entry.data;
 const { Content } = await render(entry);
 const url = `${SITE_URL}/locations/${entry.id}/`;
+const councilPage = councilByName(council);
+const nearby = (await getCollection("locations"))
+  .filter((l) => l.data.council === council && l.id !== entry.id)
+  .sort((a, b) => a.data.name.localeCompare(b.data.name));
+const usefulGuides = [
+  { slug: "register-pool-with-council", name: "How to register your pool with council" },
+  { slug: "what-fails-pool-inspection", name: "What fails a pool inspection, and how to fix it" },
+  { slug: "form-23-certificate-guide", name: "The Form 23 certificate explained" },
+  { slug: "four-year-reinspection-cycle", name: "How the four-year inspection cycle works" },
+];
 ---
 <Layout
   title={metaTitle}
   description={metaDescription}
   path={`/locations/${entry.id}/`}
+  schema={[serviceSchema(SERVICES[0], url, name)]}
 >
   <Breadcrumbs items={[{ name: "Locations", path: "/locations/" }, { name, path: `/locations/${entry.id}/` }]} />
 
@@ -31,7 +44,11 @@ const url = `${SITE_URL}/locations/${entry.id}/`;
       Pool Inspections {name} — Form 23 Certificates
     </h1>
     <div class="flex flex-wrap gap-3 mb-8 text-sm text-navy-600">
-      <span class="rounded-full bg-navy-50 px-3 py-1">{council}</span>
+      {councilPage ? (
+        <a href={`/councils/${councilPage.slug}/`} class="rounded-full bg-navy-50 px-3 py-1 hover:bg-navy-100">{council}</a>
+      ) : (
+        <span class="rounded-full bg-navy-50 px-3 py-1">{council}</span>
+      )}
       <span class="rounded-full bg-navy-50 px-3 py-1">Postcode {postcode}</span>
       <span class="rounded-full bg-navy-50 px-3 py-1">{councilRegisterName}</span>
     </div>
@@ -47,6 +64,31 @@ const url = `${SITE_URL}/locations/${entry.id}/`;
       <ul>
         {SERVICES.map((s) => (
           <li><a href={`/services/${s.slug}/`}>{s.name}</a></li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="prose-content max-w-3xl">
+      {councilPage && (
+        <>
+          <h2>Pool rules in {councilPage.short}</h2>
+          <p>
+            {name} is in {council}. Read our <a href={`/councils/${councilPage.slug}/`}>{councilPage.short} pool compliance page</a> for
+            the council's registration and certificate requirements{nearby.length > 0 ? ", and other suburbs we cover nearby" : ""}.
+          </p>
+        </>
+      )}
+      {nearby.length > 0 && (
+        <ul>
+          {nearby.map((l) => (
+            <li><a href={`/locations/${l.id}/`}>Pool inspections in {l.data.name}</a></li>
+          ))}
+        </ul>
+      )}
+      <h2>Helpful guides</h2>
+      <ul>
+        {usefulGuides.map((g) => (
+          <li><a href={`/guides/${g.slug}/`}>{g.name}</a></li>
         ))}
       </ul>
     </div>

@@ -36,7 +36,7 @@ Once lodged, the certificate is valid for four years. After that, you'll need a 
 
 ## What happens if your barrier doesn't pass?
 
-Around one in three barriers fail their first inspection, so if yours doesn't pass, you're in very ordinary company. The inspector will provide a clear list of what needs to be fixed — usually specific, actionable items like "gate hinge needs adjustment to self-close from 90 degrees" or "pot plants within 900mm of the fence need to be relocated" rather than vague generalities. Once those items are addressed, a re-inspection confirms the fix and the Form 23 is then issued. Re-inspection fees are set by your inspector, so it's worth asking about them when you get your original quote.
+Plenty of barriers fail their first inspection, so if yours doesn't pass, you're in very ordinary company. The inspector will provide a clear list of what needs to be fixed — usually specific, actionable items like "gate hinge needs adjustment to self-close from 90 degrees" or "pot plants within 900mm of the fence need to be relocated" rather than vague generalities. Once those items are addressed, a re-inspection confirms the fix and the Form 23 is then issued. Re-inspection fees are set by your inspector, so it's worth asking about them when you get your original quote.
 
 ## Who needs a Form 23, and when?
 

@@ -17,7 +17,7 @@ This matters because it's easy to assume, especially when two councils clearly d
 
 ## Where the two councils genuinely differ
 
-**The register itself.** Manningham maintains the Manningham Pool and Spa Register, covering properties across the municipality including Doncaster, Templestowe and Doncaster East. Monash maintains its own Monash Swimming Pool and Spa Register, covering suburbs including Glen Waverley, Mount Waverley, Clayton and Wheelers Hill. These are two entirely separate records — a pool registered with one council has no bearing on the other, which matters if you've owned property in both areas over time and aren't sure where your current registration sits.
+**The register itself.** Manningham maintains the Manningham pool and spa register, covering properties across the municipality including Doncaster, Templestowe and Doncaster East. Monash maintains its own Monash pool and spa register, covering suburbs including Glen Waverley, Mount Waverley, Clayton and Wheelers Hill. These are two entirely separate records — a pool registered with one council has no bearing on the other, which matters if you've owned property in both areas over time and aren't sure where your current registration sits.
 
 **Who to contact and how.** Each council runs its own registration process, with its own contact point, online form or portal, and processing timeframes. Neither council's process is inherently harder or easier — the practical difference is just that you need to deal with the specific council your property falls under, not a shared state system.
 

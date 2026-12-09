@@ -2,7 +2,7 @@
 name: "Pakenham"
 region: "Cardinia"
 council: "Cardinia Shire Council"
-councilRegisterName: "Cardinia Pool and Spa Register"
+councilRegisterName: "Cardinia pool and spa register"
 postcode: "3810"
 metaTitle: "Pool Inspections Pakenham | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Pakenham. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -12,19 +12,19 @@ Pakenham has been one of the fastest-growing suburbs anywhere in Australia over 
 
 ## What a Pakenham pool barrier inspection covers
 
-An inspection checks fence and gate height (minimum 1200mm), gaps under and within the barrier, the non-climbable zone around its outer face, and whether every gate self-closes and self-latches reliably. In Pakenham specifically, we check carefully for temporary or construction-grade fencing still in place around a completed, occupied pool, and assess whether post-handover landscaping — turf, garden beds, retaining walls — was installed with the barrier's required clearance in mind.
+An inspection checks fence and gate height (minimum 1200mm), gaps under and within the barrier, the non-climbable zone around its outer face, and whether every gate self-closes and self-latches reliably. In Pakenham specifically, inspectors check carefully for temporary or construction-grade fencing still in place around a completed, occupied pool, and assess whether post-handover landscaping — turf, garden beds, retaining walls — was installed with the barrier's required clearance in mind.
 
 ## Registering your pool with Cardinia Shire Council
 
-Every pool and spa in Pakenham needs to be listed on the Cardinia Pool and Spa Register. Given how much of the suburb's housing is recently built, it's worth confirming registration was actually completed as part of your build rather than assuming it happened automatically — this is a common gap on newer properties where the builder handled fencing but registration fell between the cracks. Once registered and certified, your Form 23 is valid for four years, and we track that expiry so a reminder reaches you ahead of your next required inspection.
+Every pool and spa in Pakenham needs to be listed on the Cardinia pool and spa register. Given how much of the suburb's housing is recently built, it's worth confirming registration was actually completed as part of your build rather than assuming it happened automatically — this is a common gap on newer properties where the builder handled fencing but registration fell between the cracks. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Pakenham barriers fail first inspection
 
-The dominant issue in Pakenham is exactly the pattern above: builder-grade or temporary fencing still standing well after a home is complete and the family has moved in. We also see newly landscaped yards where a garden bed, retaining edge or storage area has been positioned directly against the barrier, encroaching on the required non-climbable clearance. Around one in three Melbourne barriers fail their first inspection, and in Pakenham, incomplete transitions from temporary to permanent fencing is consistently the leading cause.
+The dominant issue in Pakenham is exactly the pattern above: builder-grade or temporary fencing still standing well after a home is complete and the family has moved in. Inspectors also see newly landscaped yards where a garden bed, retaining edge or storage area has been positioned directly against the barrier, encroaching on the required non-climbable clearance. In Pakenham, incomplete transitions from temporary to permanent fencing is consistently the leading cause.
 
 ## Getting an inspection in Pakenham
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Pakenham, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Cardinia Shire Council, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Pakenham, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Cardinia Shire Council. It's worth diarising your four-year renewal date at the same time.
 
 ## If you're still finishing landscaping
 
@@ -32,4 +32,4 @@ It's common in Pakenham for landscaping to be completed in stages well after the
 
 ## Other services available in Pakenham
 
-We also offer [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once a permanent compliant barrier is in place.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once a permanent compliant barrier is in place.

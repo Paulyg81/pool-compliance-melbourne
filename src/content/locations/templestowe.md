@@ -2,7 +2,7 @@
 name: "Templestowe"
 region: "Manningham"
 council: "Manningham City Council"
-councilRegisterName: "Manningham Pool and Spa Register"
+councilRegisterName: "Manningham pool and spa register"
 postcode: "3106"
 metaTitle: "Pool Inspections Templestowe | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Templestowe. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -12,20 +12,20 @@ Templestowe's semi-rural character sets it apart from most of Melbourne's middle
 
 ## What a Templestowe pool barrier inspection covers
 
-An inspection assesses fence and gate height (minimum 1200mm), gaps under the barrier, the non-climbable zone around its perimeter, and whether every gate along the boundary self-closes and self-latches. In Templestowe, we pay close attention to secondary gates — service gates near a shed, a side gate onto a driveway, or an access point through a paddock-style rear boundary — since these are often overlooked when a barrier is upgraded, even though they need to meet exactly the same standard as the main pool gate. Long fence runs also mean more opportunity for established trees and garden beds to encroach on the non-climbable zone over time.
+An inspection assesses fence and gate height (minimum 1200mm), gaps under the barrier, the non-climbable zone around its perimeter, and whether every gate along the boundary self-closes and self-latches. In Templestowe, inspectors pay close attention to secondary gates — service gates near a shed, a side gate onto a driveway, or an access point through a paddock-style rear boundary — since these are often overlooked when a barrier is upgraded, even though they need to meet exactly the same standard as the main pool gate. Long fence runs also mean more opportunity for established trees and garden beds to encroach on the non-climbable zone over time.
 
 ## Registering your pool with Manningham City Council
 
-All pools and spas in Templestowe are registered on the Manningham Pool and Spa Register. Larger, semi-rural blocks here sometimes have pools that were installed with minimal council involvement decades ago, so if you're unsure whether your property's pool is currently registered, Manningham City Council can confirm this before you book an inspection. Once registered and certified, your Form 23 is valid for four years, and we track that expiry date so a reminder reaches you ahead of your next required inspection.
+All pools and spas in Templestowe are registered on the Manningham pool and spa register. Larger, semi-rural blocks here sometimes have pools that were installed with minimal council involvement decades ago, so if you're unsure whether your property's pool is currently registered, Manningham City Council can confirm this before you book an inspection. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Templestowe barriers fail first inspection
 
-The most common issue in Templestowe is a secondary gate — one that isn't the main entry point to the pool area — that either doesn't self-close or has been propped open for convenience, particularly on properties where the pool sits well away from the house and multiple boundary sections come into play. Overgrown garden beds and established trees encroaching on the non-climbable zone along longer fence runs are the other recurring issue. Around one in three Melbourne barriers fail on the first inspection, and Templestowe's larger, more complex boundary layouts put it toward the higher end of that figure.
+The most common issue in Templestowe is a secondary gate — one that isn't the main entry point to the pool area — that either doesn't self-close or has been propped open for convenience, particularly on properties where the pool sits well away from the house and multiple boundary sections come into play. Overgrown garden beds and established trees encroaching on the non-climbable zone along longer fence runs are the other recurring issue.
 
 ## Getting an inspection in Templestowe
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Templestowe, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance on the day. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Manningham City Council, and we send reminders for that deadline and your four-year renewal.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Templestowe, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Manningham City Council. It's worth diarising your four-year renewal date at the same time.
 
 ## Other services available in Templestowe
 
-We also handle [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once identified issues along a longer boundary have been resolved.
+We can also connect you with inspectors for [spa barrier inspections](/services/spa-barrier-inspection/), [pre-sale pool inspections](/services/pre-sale-pool-inspection/) for vendors, [rental pool compliance](/services/rental-pool-compliance/) for landlords, standalone [Form 23 certificate](/services/form-23-certificate/) bookings, and [re-inspections](/services/re-inspection/) once identified issues along a longer boundary have been resolved.

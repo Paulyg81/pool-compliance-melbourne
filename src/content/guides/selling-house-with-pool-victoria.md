@@ -20,7 +20,7 @@ If you don't have a current Form 23, or your existing one has expired, this isn'
 
 The most common mistake vendors make is leaving this until a buyer's solicitor or conveyancer asks for it during due diligence — often only a couple of weeks before settlement, when time pressure makes any barrier issues far more stressful to resolve. The better approach is to treat your pool barrier inspection as one of the very first things you organise once you decide to sell, alongside getting photos taken and choosing an agent.
 
-Arranging it early gives you time to deal with the fact that around one in three barriers fail their first inspection. If yours does, you'll need to make repairs and have a re-inspection before a Form 23 can be issued — and doing this before your campaign launches, rather than during a live sale with an anxious buyer waiting, is considerably less stressful.
+Arranging it early gives you time to deal with a fail, which is common on a first inspection. If yours does, you'll need to make repairs and have a re-inspection before a Form 23 can be issued — and doing this before your campaign launches, rather than during a live sale with an anxious buyer waiting, is considerably less stressful.
 
 ## What if your existing Form 23 is still valid?
 

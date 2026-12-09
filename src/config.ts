@@ -144,4 +144,12 @@ export const SUBURBS: SuburbRef[] = [
   { slug: "pakenham", name: "Pakenham" },
   { slug: "croydon", name: "Croydon" },
   { slug: "keilor", name: "Keilor" },
+  { slug: "hampton", name: "Hampton" },
+  { slug: "mount-waverley", name: "Mount Waverley" },
+  { slug: "camberwell", name: "Camberwell" },
+  { slug: "blackburn", name: "Blackburn" },
+  { slug: "cheltenham", name: "Cheltenham" },
+  { slug: "eltham", name: "Eltham" },
+  { slug: "ferntree-gully", name: "Ferntree Gully" },
+  { slug: "hoppers-crossing", name: "Hoppers Crossing" },
 ];
