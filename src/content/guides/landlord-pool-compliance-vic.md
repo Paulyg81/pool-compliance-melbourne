@@ -4,7 +4,7 @@ h1: "Landlord Pool Compliance in Victoria: What Property Managers Need to Know"
 metaTitle: "Landlord Pool Compliance Victoria | Guide"
 metaDescription: "Landlords and property managers carry the same pool barrier compliance obligations as owner-occupiers. Here's what to track across a rental portfolio."
 publishDate: 2025-03-24
-updatedDate: 2026-12-08
+updatedDate: 2026-12-13
 relatedServices: ["rental-pool-compliance", "form-23-certificate"]
 ---
 
@@ -45,7 +45,7 @@ There's also a practical business reason to stay on top of this beyond the legal
 
 ## Managing compliance across multiple properties
 
-For landlords or property managers overseeing several properties with pools, the key challenge is usually tracking multiple four-year cycles rather than any single inspection itself. A simple shared record — property address, last Form 23 issue date, next renewal date — goes a long way, whether that's a spreadsheet or built into a property management system. When you book through Pool Compliance Melbourne, we track your renewal date automatically and send reminders ahead of expiry, which removes the manual tracking burden across a portfolio.
+For landlords or property managers overseeing several properties with pools, the key challenge is usually tracking multiple four-year cycles rather than any single inspection itself. A simple shared record — property address, last Form 23 issue date, next renewal date — goes a long way, whether that's a spreadsheet or built into a property management system. When you request a quote through us for a property in your portfolio, we connect you with an independent, BPC-registered inspector who can advise on scheduling across multiple properties, which helps take some of the manual tracking burden off your plate.
 
 ## Frequently asked questions
 
