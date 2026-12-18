@@ -3,115 +3,265 @@ import { FORM_WEBHOOK_URL, SUBURBS } from "../config";
 
 export interface Props {
   suburb?: string;
+  service?: string;
   heading?: string;
   subtext?: string;
 }
 const {
   suburb,
+  service,
   heading = "Get connected with a local inspector",
   subtext = "Tell us a bit about your pool or spa and we'll put you in touch with an independent, BPC-registered inspector who will quote and arrange a time directly with you.",
 } = Astro.props;
+
+const suburbs = [...SUBURBS].sort((a, b) => a.name.localeCompare(b.name));
+
+// Values are what lands in the lead record, so keep them readable.
+// `slugs` pre-selects the option when the form sits on that service page.
+const needs = [
+  { value: "First inspection / not sure", label: "First inspection or not sure", slugs: ["pool-barrier-inspection", "form-23-certificate"] },
+  { value: "Four-year renewal", label: "Four-year renewal (certificate due)", slugs: [] },
+  { value: "Selling the property", label: "Selling the property", slugs: ["pre-sale-pool-inspection"] },
+  { value: "Rental property", label: "Rental property (landlord or agent)", slugs: ["rental-pool-compliance"] },
+  { value: "Re-inspection after a fail", label: "Re-inspection after a failed inspection", slugs: ["re-inspection"] },
+  { value: "Spa only", label: "Spa only", slugs: ["spa-barrier-inspection"] },
+  { value: "Council letter received", label: "I've received a council letter", slugs: [] },
+];
+const selectedNeed = needs.find((n) => service && n.slugs.includes(service))?.value;
+const spaDefault = service === "spa-barrier-inspection";
+
+const field =
+  "w-full rounded-lg border border-navy-200 px-3.5 py-2.5 text-navy-900 focus:border-accent-500 focus:ring-2 focus:ring-accent-100 outline-none bg-white aria-[invalid=true]:border-red-500";
 ---
 <div id="quote-form" class="scroll-mt-24 rounded-2xl border border-navy-100 bg-white shadow-sm p-6 md:p-8">
-  <h2 class="text-2xl font-bold text-navy-900 mb-2">{heading}</h2>
-  <p class="text-navy-600 mb-6">{subtext}</p>
+  <div class="quote-form-body">
+    <h2 class="text-2xl font-bold text-navy-900 mb-2">{heading}</h2>
+    <p class="text-navy-600 mb-4">{subtext}</p>
+    <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm text-navy-700 mb-6">
+      <li class="flex items-center gap-1.5"><span class="text-accent-600 font-bold" aria-hidden="true">✓</span> Free, no obligation</li>
+      <li class="flex items-center gap-1.5"><span class="text-accent-600 font-bold" aria-hidden="true">✓</span> BPC-registered inspectors</li>
+      <li class="flex items-center gap-1.5"><span class="text-accent-600 font-bold" aria-hidden="true">✓</span> Takes about 30 seconds</li>
+    </ul>
 
-  <form class="quote-form grid grid-cols-1 sm:grid-cols-2 gap-4" data-webhook={FORM_WEBHOOK_URL} novalidate>
-    <div class="sm:col-span-1">
-      <label for="qf-name" class="block text-sm font-medium text-navy-800 mb-1">Full name</label>
-      <input
-        id="qf-name"
-        type="text"
-        name="name"
-        required
-        autocomplete="name"
-        class="w-full rounded-lg border border-navy-200 px-3.5 py-2.5 text-navy-900 focus:border-accent-500 focus:ring-2 focus:ring-accent-100 outline-none"
-      />
-    </div>
-
-    <div class="sm:col-span-1">
-      <label for="qf-phone" class="block text-sm font-medium text-navy-800 mb-1">Phone number</label>
-      <input
-        id="qf-phone"
-        type="tel"
-        name="phone"
-        required
-        autocomplete="tel"
-        class="w-full rounded-lg border border-navy-200 px-3.5 py-2.5 text-navy-900 focus:border-accent-500 focus:ring-2 focus:ring-accent-100 outline-none"
-      />
-    </div>
-
-    <div class="sm:col-span-1">
-      <label for="qf-suburb" class="block text-sm font-medium text-navy-800 mb-1">Suburb</label>
-      <select
-        id="qf-suburb"
-        name="suburb"
-        required
-        class="w-full rounded-lg border border-navy-200 px-3.5 py-2.5 text-navy-900 focus:border-accent-500 focus:ring-2 focus:ring-accent-100 outline-none bg-white"
-      >
-        <option value="">Select your suburb</option>
-        {SUBURBS.map((s) => (
-          <option value={s.name} selected={suburb === s.name}>{s.name}</option>
-        ))}
-        <option value="Other Melbourne suburb">Other Melbourne suburb</option>
-      </select>
-    </div>
-
-    <div class="sm:col-span-1">
-      <label for="qf-contact-time" class="block text-sm font-medium text-navy-800 mb-1">Best time to call</label>
-      <select
-        id="qf-contact-time"
-        name="contactTime"
-        class="w-full rounded-lg border border-navy-200 px-3.5 py-2.5 text-navy-900 focus:border-accent-500 focus:ring-2 focus:ring-accent-100 outline-none bg-white"
-      >
-        <option value="Anytime">Anytime</option>
-        <option value="Morning (7am–11am)">Morning (7am–11am)</option>
-        <option value="Midday (11am–2pm)">Midday (11am–2pm)</option>
-        <option value="Afternoon (2pm–6pm)">Afternoon (2pm–6pm)</option>
-      </select>
-    </div>
-
-    <fieldset class="sm:col-span-2">
-      <legend class="block text-sm font-medium text-navy-800 mb-1">Pool or spa?</legend>
-      <div class="flex gap-6">
-        <label class="inline-flex items-center gap-2 text-navy-800">
-          <input type="radio" name="poolOrSpa" value="Pool" checked class="text-accent-600 focus:ring-accent-500" />
-          Pool
-        </label>
-        <label class="inline-flex items-center gap-2 text-navy-800">
-          <input type="radio" name="poolOrSpa" value="Spa" class="text-accent-600 focus:ring-accent-500" />
-          Spa
-        </label>
+    <form class="quote-form grid grid-cols-1 sm:grid-cols-2 gap-4" data-webhook={FORM_WEBHOOK_URL} novalidate>
+      <div>
+        <label for="qf-name" class="block text-sm font-medium text-navy-800 mb-1">Full name</label>
+        <input id="qf-name" type="text" name="name" required autocomplete="name" class={field} aria-describedby="qf-name-err" />
+        <p id="qf-name-err" class="field-error hidden text-sm text-red-700 mt-1">Please enter your name.</p>
       </div>
-    </fieldset>
 
-    <div class="sm:col-span-2">
-      <button
-        type="submit"
-        class="w-full rounded-lg bg-accent-500 hover:bg-accent-600 disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold px-6 py-3.5 transition-colors"
-      >
-        Get My Free Quote
-      </button>
+      <div>
+        <label for="qf-phone" class="block text-sm font-medium text-navy-800 mb-1">Phone number</label>
+        <input id="qf-phone" type="tel" name="phone" required autocomplete="tel" inputmode="tel" placeholder="04xx xxx xxx" class={field} aria-describedby="qf-phone-err" />
+        <p id="qf-phone-err" class="field-error hidden text-sm text-red-700 mt-1">Please enter an Australian mobile or landline number.</p>
+      </div>
+
+      <div>
+        <label for="qf-suburb" class="block text-sm font-medium text-navy-800 mb-1">Suburb</label>
+        <select id="qf-suburb" name="suburb" required class={field} aria-describedby="qf-suburb-err">
+          <option value="">Select your suburb</option>
+          {suburbs.map((s) => (
+            <option value={s.name} selected={suburb === s.name}>{s.name}</option>
+          ))}
+          <option value="Other Melbourne suburb">Other Melbourne suburb</option>
+        </select>
+        <p id="qf-suburb-err" class="field-error hidden text-sm text-red-700 mt-1">Please choose your suburb.</p>
+      </div>
+
+      <div class="other-suburb hidden">
+        <label for="qf-other-suburb" class="block text-sm font-medium text-navy-800 mb-1">Which suburb?</label>
+        <input id="qf-other-suburb" type="text" name="otherSuburb" autocomplete="address-level2" class={field} aria-describedby="qf-other-err" />
+        <p id="qf-other-err" class="field-error hidden text-sm text-red-700 mt-1">Please type your suburb.</p>
+      </div>
+
+      <div>
+        <label for="qf-need" class="block text-sm font-medium text-navy-800 mb-1">What do you need?</label>
+        <select id="qf-need" name="need" class={field}>
+          {needs.map((n) => (
+            <option value={n.value} selected={selectedNeed === n.value}>{n.label}</option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <label for="qf-email" class="block text-sm font-medium text-navy-800 mb-1">Email <span class="font-normal text-navy-500">(optional)</span></label>
+        <input id="qf-email" type="email" name="email" autocomplete="email" class={field} aria-describedby="qf-email-err" />
+        <p id="qf-email-err" class="field-error hidden text-sm text-red-700 mt-1">Please check your email address.</p>
+      </div>
+
+      <div>
+        <label for="qf-contact-time" class="block text-sm font-medium text-navy-800 mb-1">Best time to call</label>
+        <select id="qf-contact-time" name="contactTime" class={field}>
+          <option value="Anytime">Anytime</option>
+          <option value="Morning (7am–11am)">Morning (7am–11am)</option>
+          <option value="Midday (11am–2pm)">Midday (11am–2pm)</option>
+          <option value="Afternoon (2pm–6pm)">Afternoon (2pm–6pm)</option>
+        </select>
+      </div>
+
+      <fieldset class="sm:col-span-2">
+        <legend class="block text-sm font-medium text-navy-800 mb-1">Pool or spa?</legend>
+        <div class="flex flex-wrap gap-6">
+          <label class="inline-flex items-center gap-2 text-navy-800">
+            <input type="radio" name="poolOrSpa" value="Pool" checked={!spaDefault} class="text-accent-600 focus:ring-accent-500" />
+            Pool
+          </label>
+          <label class="inline-flex items-center gap-2 text-navy-800">
+            <input type="radio" name="poolOrSpa" value="Spa" checked={spaDefault} class="text-accent-600 focus:ring-accent-500" />
+            Spa
+          </label>
+          <label class="inline-flex items-center gap-2 text-navy-800">
+            <input type="radio" name="poolOrSpa" value="Pool and spa" class="text-accent-600 focus:ring-accent-500" />
+            Both
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Spam trap: hidden from people, often filled in by bots. -->
+      <div class="hidden" aria-hidden="true">
+        <label>Leave this empty <input type="text" name="company_website" tabindex="-1" autocomplete="off" /></label>
+      </div>
+
+      <div class="sm:col-span-2">
+        <button
+          type="submit"
+          class="w-full rounded-lg bg-accent-500 hover:bg-accent-600 disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold px-6 py-3.5 transition-colors"
+        >
+          Get My Free Quote
+        </button>
+        <p class="text-xs text-navy-500 mt-3">
+          By sending this form you agree that we can pass your details to an independent, BPC-registered inspector so they can contact you.
+          See our <a href="/privacy/" class="underline hover:text-navy-700">privacy policy</a>.
+        </p>
+      </div>
+
+      <p class="form-status sm:col-span-2 text-sm" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="quote-form-success hidden text-center py-6" tabindex="-1">
+    <p class="text-4xl mb-3" aria-hidden="true">✓</p>
+    <h2 class="text-2xl font-bold text-navy-900 mb-2">Thanks, we've got your details</h2>
+    <p class="text-navy-600 max-w-md mx-auto mb-6">
+      We'll pass them to an independent, BPC-registered inspector who covers your area. They'll contact you directly to confirm pricing and a time.
+    </p>
+    <div class="text-left max-w-md mx-auto rounded-xl bg-navy-50 p-5 text-sm text-navy-700">
+      <p class="font-semibold text-navy-900 mb-2">While you wait</p>
+      <ul class="space-y-1.5 list-disc pl-5">
+        <li><a href="/guides/diy-pool-fence-compliance-check/" class="underline hover:text-accent-700">Run a quick DIY check of your pool fence</a></li>
+        <li><a href="/guides/what-fails-pool-inspection/" class="underline hover:text-accent-700">See what most often fails an inspection</a></li>
+      </ul>
     </div>
-
-    <p class="form-status sm:col-span-2 text-sm" role="status" aria-live="polite"></p>
-  </form>
+  </div>
 </div>
 
 <script>
-  const forms = document.querySelectorAll<HTMLFormElement>("form.quote-form");
+  const TRACKING_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "msclkid"];
+  const STORE_KEY = "pcm_attribution";
 
-  forms.forEach((form) => {
+  // Keep the first landing page's ad and campaign tags for the session,
+  // so a visitor who browses a few pages before enquiring is still attributed.
+  function attribution(): Record<string, string> {
+    let saved: Record<string, string> = {};
+    try {
+      saved = JSON.parse(sessionStorage.getItem(STORE_KEY) || "{}");
+    } catch {}
+    const params = new URLSearchParams(window.location.search);
+    const fresh: Record<string, string> = {};
+    TRACKING_KEYS.forEach((k) => {
+      const v = params.get(k);
+      if (v) fresh[k] = v.slice(0, 200);
+    });
+    if (!saved.landingPage) {
+      saved.landingPage = window.location.href;
+      if (document.referrer && !document.referrer.startsWith(window.location.origin)) saved.referrer = document.referrer;
+    }
+    const merged = Object.keys(fresh).length ? { ...saved, ...fresh } : saved;
+    try {
+      sessionStorage.setItem(STORE_KEY, JSON.stringify(merged));
+    } catch {}
+    return merged;
+  }
+
+  function validPhone(raw: string) {
+    let digits = raw.replace(/[^\d+]/g, "");
+    if (digits.startsWith("+61")) digits = "0" + digits.slice(3);
+    else if (digits.startsWith("61") && digits.length === 11) digits = "0" + digits.slice(2);
+    return /^0[2-478]\d{8}$/.test(digits) || /^1[38]00\d{6}$/.test(digits);
+  }
+
+  function setError(input: HTMLInputElement | HTMLSelectElement, show: boolean) {
+    input.setAttribute("aria-invalid", String(show));
+    const id = input.getAttribute("aria-describedby");
+    const msg = id ? document.getElementById(id) : null;
+    msg?.classList.toggle("hidden", !show);
+  }
+
+  attribution();
+
+  document.querySelectorAll<HTMLFormElement>("form.quote-form").forEach((form) => {
+    const wrapper = form.closest<HTMLElement>("#quote-form") ?? form.parentElement!;
+    const suburbSelect = form.querySelector<HTMLSelectElement>('[name="suburb"]')!;
+    const otherWrap = form.querySelector<HTMLElement>(".other-suburb")!;
+    const otherInput = form.querySelector<HTMLInputElement>('[name="otherSuburb"]')!;
+    let started = false;
+
+    const syncOther = () => otherWrap.classList.toggle("hidden", suburbSelect.value !== "Other Melbourne suburb");
+    suburbSelect.addEventListener("change", syncOther);
+    syncOther();
+
+    form.addEventListener("focusin", () => {
+      if (started) return;
+      started = true;
+      (window as any).dataLayer?.push({ event: "quote_form_start", page: window.location.pathname });
+    });
+
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
 
-      const status = form.querySelector<HTMLParagraphElement>(".form-status");
-      const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      const status = form.querySelector<HTMLParagraphElement>(".form-status")!;
+      const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
       const webhook = form.dataset.webhook;
-      if (!webhook || !status || !button) return;
+      if (!webhook) return;
+
+      const name = form.querySelector<HTMLInputElement>('[name="name"]')!;
+      const phone = form.querySelector<HTMLInputElement>('[name="phone"]')!;
+      const email = form.querySelector<HTMLInputElement>('[name="email"]')!;
+      const checks: [HTMLInputElement | HTMLSelectElement, boolean][] = [
+        [name, name.value.trim().length >= 2],
+        [phone, validPhone(phone.value)],
+        [suburbSelect, suburbSelect.value !== ""],
+        [otherInput, suburbSelect.value !== "Other Melbourne suburb" || otherInput.value.trim().length >= 2],
+        [email, email.value.trim() === "" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())],
+      ];
+      checks.forEach(([el, ok]) => setError(el, !ok));
+      const firstBad = checks.find(([, ok]) => !ok);
+      if (firstBad) {
+        firstBad[0].focus();
+        status.textContent = "Please check the highlighted fields.";
+        status.className = "form-status sm:col-span-2 text-sm text-red-700 font-medium";
+        return;
+      }
 
       const formData = new FormData(form);
-      const payload = Object.fromEntries(formData.entries());
+      // Bots fill the hidden field; pretend success and send nothing.
+      if (String(formData.get("company_website") || "").trim() !== "") {
+        wrapper.querySelector(".quote-form-body")?.classList.add("hidden");
+        wrapper.querySelector(".quote-form-success")?.classList.remove("hidden");
+        return;
+      }
+      formData.delete("company_website");
+
+      const payload: Record<string, string> = {};
+      formData.forEach((v, k) => {
+        payload[k] = String(v).trim();
+      });
+      if (payload.suburb === "Other Melbourne suburb" && payload.otherSuburb) {
+        payload.suburb = `${payload.otherSuburb} (other)`;
+      }
+      delete payload.otherSuburb;
+      if (!payload.email) delete payload.email;
+      Object.assign(payload, attribution());
       payload.page = window.location.href;
       payload.submittedAt = new Date().toISOString();
 
@@ -127,14 +277,16 @@ const {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload),
         });
-
         if (!response.ok) throw new Error("Request failed");
 
         form.reset();
-        status.textContent = "Thanks — we've received your details. A local BPC-registered inspector will be in touch shortly.";
-        status.classList.add("text-green-700", "font-medium");
+        wrapper.querySelector(".quote-form-body")?.classList.add("hidden");
+        const success = wrapper.querySelector<HTMLElement>(".quote-form-success");
+        success?.classList.remove("hidden");
+        success?.focus();
+        (window as any).dataLayer?.push({ event: "generate_lead", form: "quote", need: payload.need, suburb: payload.suburb });
       } catch (error) {
-        status.textContent = "Something went wrong sending your request. Please try again in a moment.";
+        status.textContent = "Something went wrong sending your request. Please check your connection and try again in a moment.";
         status.classList.add("text-red-700", "font-medium");
       } finally {
         button.disabled = false;

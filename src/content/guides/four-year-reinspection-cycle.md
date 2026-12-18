@@ -42,7 +42,7 @@ The most reliable way to avoid a lapsed certificate is simply knowing your expir
 3. **Keep a copy of your Form 23** somewhere accessible, since you'll want to reference the issue date and may need it again if you sell the property before the next renewal is due.
 4. **Flag any landscaping or renovation work** near the pool to whoever inspects it next, even if it happens partway through the four-year cycle, since changes to ground levels or nearby structures are a common source of new non-compliance.
 
-Pool Compliance Melbourne tracks your four-year renewal date automatically once you've booked an inspection through us, and sends a reminder well ahead of expiry — so you're prompted to book your next inspection before it becomes urgent, rather than after council has already followed up.
+The simplest safeguard is to diarise your renewal date the day your Form 23 is issued, with a reminder a couple of months ahead of expiry, so you're prompted to book your next inspection before it becomes urgent, rather than after council has already followed up.
 
 ## Does the four-year cycle apply to spas too?
 

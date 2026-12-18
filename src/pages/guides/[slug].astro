@@ -19,12 +19,20 @@ const { title, h1, metaTitle, metaDescription, publishDate, updatedDate, related
 const { Content } = await render(entry);
 const url = `${SITE_URL}/guides/${entry.id}/`;
 
+const pairHash = (x: string, y: string) => {
+  let h = 2166136261;
+  for (const ch of x + "|" + y) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  return h >>> 0;
+};
+
 const related = SERVICES.filter((s) => relatedServices.includes(s.slug));
 const relatedGuides = (await getCollection("guides"))
   .filter((g) => g.id !== entry.id)
   .map((g) => ({ g, score: g.data.relatedServices.filter((r) => relatedServices.includes(r)).length }))
   .filter((x) => x.score > 0)
-  .sort((a, b) => b.score - a.score || b.g.data.publishDate.getTime() - a.g.data.publishDate.getTime())
+  // Ties are broken by a stable per-pair hash rather than by date, so older
+  // guides get linked as often as the newest ones.
+  .sort((a, b) => b.score - a.score || pairHash(entry.id, a.g.id) - pairHash(entry.id, b.g.id))
   .slice(0, 4)
   .map((x) => x.g);
 

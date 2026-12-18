@@ -55,7 +55,7 @@ The process itself is straightforward: arrange an inspection, have a BPC-registe
 
 **Does the Form 23 cover spas as well as pools?** Yes. If your spa holds more than 300mm of water, whether it's a fixed in-ground spa or a portable above-ground unit, it's treated the same as a swimming pool under Victorian barrier requirements and needs its own Form 23.
 
-**Can I lodge the Form 23 with council myself?** Yes, lodgement with your local council is the pool owner's responsibility, though we send reminders ahead of the 30-day deadline so you don't need to track it manually.
+**Can I lodge the Form 23 with council myself?** Yes, lodgement with your local council is the pool owner's responsibility, so it's worth diarising the 30-day deadline the day your certificate is issued.
 
 **Is a Form 23 the same as pool registration?** Not quite. Registration is the record of your pool or spa existing on council's register; the Form 23 is the certificate confirming the barrier is compliant, which is required both for initial registration and for ongoing four-year renewals.
 

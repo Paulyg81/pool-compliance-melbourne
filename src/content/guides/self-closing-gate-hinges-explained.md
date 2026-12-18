@@ -38,7 +38,7 @@ Beyond the swing itself, the latch has its own requirements. It needs to be posi
 
 ## How this usually gets fixed
 
-In the large majority of cases, this is a genuinely minor fix — adjusting the spring tension screw, replacing a worn spring hinge outright (inexpensive and takes minutes), or realigning a strike plate so the latch engages consistently. It's rarely a sign the whole gate needs replacing. A fencing contractor or competent handyperson can typically resolve a hinge issue in a single visit, which is exactly the kind of fix that's meant to be sorted before your included re-inspection, not a reason to assume your barrier has a deeper problem.
+In the large majority of cases, this is a genuinely minor fix — adjusting the spring tension screw, replacing a worn spring hinge outright (inexpensive and takes minutes), or realigning a strike plate so the latch engages consistently. It's rarely a sign the whole gate needs replacing. A fencing contractor or competent handyperson can typically resolve a hinge issue in a single visit, which is exactly the kind of fix that's meant to be sorted before your re-inspection, not a reason to assume your barrier has a deeper problem.
 
 ## What to check yourself before booking
 

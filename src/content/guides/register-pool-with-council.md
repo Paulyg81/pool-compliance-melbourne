@@ -45,7 +45,7 @@ You need both. A registered pool without a current Form 23 is still non-complian
 Once registered, your property enters your council's ongoing compliance monitoring. This typically means:
 
 - Your pool or spa is on record, and council can follow up if your certification lapses.
-- You'll receive reminders (from council, and separately from us if you've booked through Pool Compliance Melbourne) as your four-year re-inspection date approaches.
+- Some councils send reminder correspondence as your four-year re-inspection date approaches, but it's safest to diarise the date yourself rather than rely on a letter.
 - If you sell the property, the registration and certification history usually needs to be provided to the purchaser as part of the sale.
 
 ## What if you've never registered an existing pool?

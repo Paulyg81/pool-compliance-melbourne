@@ -209,7 +209,7 @@ export const COUNCILS: Council[] = [
     short: "Yarra Ranges",
     area: "Melbourne's outer east",
     intro: [
-      "Yarra Ranges stretches from Croydon's outer streets and Lilydale to the Dandenong Ranges and the Yarra Valley. Blocks are often large, sloping and heavily vegetated.",
+      "Yarra Ranges stretches from Mooroolbark and Lilydale to the Dandenong Ranges and the Yarra Valley. Blocks are often large, sloping and heavily vegetated.",
       "Terrain is the recurring factor: retaining walls that fall short on the pool side, split-level transitions in the barrier, and gates on inclines that don't self-close.",
     ],
   },

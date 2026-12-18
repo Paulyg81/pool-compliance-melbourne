@@ -5,7 +5,7 @@ Static marketing and SEO site for poolcompliancemelbourne.com.au.
 ## Stack and build
 
 - Astro 7 + Tailwind 4, `output: 'static'`.
-- Build: `ASTRO_TELEMETRY_DISABLED=1 npx astro build` (output in `dist/`, 62 pages as of Dec 2026).
+- Build: `ASTRO_TELEMETRY_DISABLED=1 npx astro build` (output in `dist/`, 118 pages as of 18 Dec 2026).
 - This folder is inside iCloud-synced Documents, and iCloud offloads `node_modules`, so a build here can hang for many minutes. If it stalls, build a copy outside iCloud instead: `git archive HEAD | tar -x -C <tmpdir>`, copy in any uncommitted files, then `npm ci` and build there.
 
 ## Deploy

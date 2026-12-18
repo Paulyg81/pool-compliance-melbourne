@@ -43,7 +43,7 @@ Short-term rental platforms don't typically verify pool compliance directly, but
 
 ## Multiple short-term rental properties
 
-If you manage several short-term rental properties with pools — a growing pattern for hosts operating small portfolios — the same four-year tracking challenge applies as it does for traditional landlords. Each property has its own certification date, and keeping track of renewal dates across a handful of listings is easy to lose track of amid booking calendars, cleaning schedules, and guest communication. We track your renewal date automatically once you've booked an inspection through us, which removes one thing from an already busy operational list.
+If you manage several short-term rental properties with pools — a growing pattern for hosts operating small portfolios — the same four-year tracking challenge applies as it does for traditional landlords. Each property has its own certification date, and keeping track of renewal dates across a handful of listings is easy to lose track of amid booking calendars, cleaning schedules, and guest communication. A single calendar entry for each listing's expiry date, with a reminder a couple of months ahead, removes one thing from an already busy operational list.
 
 ## Co-hosts, property managers, and delegated responsibility
 

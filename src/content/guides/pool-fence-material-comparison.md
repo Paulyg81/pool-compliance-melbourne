@@ -49,7 +49,7 @@ Using part of a pool's own wall (common with above-ground pools) or a section of
 
 If you're planning a new pool and choosing a material, the comparison above suggests leaning toward whichever material suits your garden and budget while being realistic about its specific maintenance habit — glass needs its fixing hardware checked periodically rather than being "install and forget," timber needs more regular attention to gaps and gate alignment than aluminium does, and aluminium's main vulnerability is usually hardware and surrounding landscaping rather than the fence itself.
 
-If you already have a barrier in one of these materials and you're preparing for a [pool barrier inspection](/services/pool-barrier-inspection) or a scheduled re-inspection, it's worth specifically checking your material's known failure points before the inspector arrives — gate hardware for aluminium, base gaps and panel fixings for glass, rail position and gap width for timber, and access points for any wall section used as a barrier.
+If you already have a barrier in one of these materials and you're preparing for a [pool barrier inspection](/services/pool-barrier-inspection/) or a scheduled re-inspection, it's worth specifically checking your material's known failure points before the inspector arrives — gate hardware for aluminium, base gaps and panel fixings for glass, rail position and gap width for timber, and access points for any wall section used as a barrier.
 
 ## Mixed-material barriers
 

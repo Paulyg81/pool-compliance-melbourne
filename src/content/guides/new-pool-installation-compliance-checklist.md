@@ -23,7 +23,7 @@ The minimum barrier height in Victoria is 1200mm, measured from the ground level
 
 ## 2. Plan the non-climbable zone into your landscaping design, not as an afterthought
 
-The [non-climbable zone](/services/pool-barrier-inspection) — a clear area generally around 900mm wide on the outside of the barrier — is one of the most common causes of a first-time fail, and it's almost always avoidable with early planning. Before finalising your landscaping design:
+The [non-climbable zone](/guides/pool-fence-non-climbable-zone-explained/) — a clear area generally around 900mm wide on the outside of the barrier — is one of the most common causes of a first-time fail, and it's almost always avoidable with early planning. Before finalising your landscaping design:
 
 - Map out where garden beds, retaining walls, built-in seating, pot plant positions, and any outdoor structures will sit relative to the fence line, and keep this zone clear in the design rather than discovering the conflict after planting is done.
 - Be specifically cautious with air conditioning units, pool equipment enclosures, and storage sheds — these are frequently positioned for practical access reasons without the non-climbable zone being considered, and relocating a condenser unit after installation is a real cost.
@@ -35,15 +35,15 @@ Every gate needs to self-close and self-latch reliably from any open position �
 
 - Specify a self-closing hinge and latch rated for the gate's actual weight — a heavier glass or timber gate on under-specified hardware is a common and avoidable early failure point.
 - Position the gate opening away from areas with regular foot traffic or where it might be propped open during construction and forgotten about before final inspection.
-- If you're comparing [fence materials](/guides/pool-fence-material-comparison), factor gate hardware into that comparison specifically, since it's where most material-related compliance issues actually originate.
+- If you're comparing [fence materials](/guides/pool-fence-material-comparison/), factor gate hardware into that comparison specifically, since it's where most material-related compliance issues actually originate.
 
 ## 4. Register the pool as soon as it holds water, not after landscaping is finished
 
-[Council registration](/services/pool-barrier-inspection) should happen as soon as the pool is holding water, regardless of whether surrounding landscaping, decking, or final fencing touches are complete. It's common for builders to leave this step to the homeowner, so confirm explicitly whether registration is included in your build contract or whether it's on you to action separately. Registering early also starts the clock on your compliance obligations clearly, rather than leaving an ambiguous gap between completion and registration that can later cause confusion about your actual compliance timeline.
+[Council registration](/guides/register-pool-with-council/) should happen as soon as the pool is holding water, regardless of whether surrounding landscaping, decking, or final fencing touches are complete. It's common for builders to leave this step to the homeowner, so confirm explicitly whether registration is included in your build contract or whether it's on you to action separately. Registering early also starts the clock on your compliance obligations clearly, rather than leaving an ambiguous gap between completion and registration that can later cause confusion about your actual compliance timeline.
 
 ## 5. Book your initial inspection before you consider the project finished
 
-Many owners treat "pool finished" and "pool compliant" as the same milestone, but they're separate steps. Once the barrier, gates, and surrounding landscaping are complete, book a [pool barrier inspection](/services/pool-barrier-inspection) to get your first Form 23 — this is what actually starts your four-year [re-inspection cycle](/guides/four-year-reinspection-cycle) from a known date, and it's the document you'll need for any future sale, council follow-up, or insurance query.
+Many owners treat "pool finished" and "pool compliant" as the same milestone, but they're separate steps. Once the barrier, gates, and surrounding landscaping are complete, book a [pool barrier inspection](/services/pool-barrier-inspection/) to get your first Form 23 — this is what actually starts your four-year [re-inspection cycle](/guides/four-year-reinspection-cycle/) from a known date, and it's the document you'll need for any future sale, council follow-up, or insurance query.
 
 ## 6. Walk the barrier yourself before the inspector does
 
@@ -55,7 +55,7 @@ Keep a copy of your fencing supplier's specification sheet, your building permit
 
 ## What happens if the first inspection still finds an issue
 
-Even with careful planning, it's common for a newly built barrier to have at least one issue flagged at the first inspection — new installations fail first visits too, often over something minor like a gate latch needing adjustment or a single landscaping item encroaching on the non-climbable zone. This isn't a sign the planning process failed; it's a normal part of the process, and the included [re-inspection](/services/re-inspection) exists specifically for this reason. The goal of planning ahead isn't to guarantee a flawless first pass — it's to avoid the expensive category of issue, like a fence built at the wrong height or on the wrong footprint, rather than the quick category, like a hinge adjustment.
+Even with careful planning, it's common for a newly built barrier to have at least one issue flagged at the first inspection — new installations fail first visits too, often over something minor like a gate latch needing adjustment or a single landscaping item encroaching on the non-climbable zone. This isn't a sign the planning process failed; it's a normal part of the process, and the follow-up [re-inspection](/services/re-inspection/) exists specifically for this reason. The goal of planning ahead isn't to guarantee a flawless first pass — it's to avoid the expensive category of issue, like a fence built at the wrong height or on the wrong footprint, rather than the quick category, like a hinge adjustment.
 
 ## The practical takeaway
 

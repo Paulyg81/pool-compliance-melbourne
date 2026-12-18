@@ -22,9 +22,9 @@ None of this involves a council employee walking your property with a tape measu
 
 ## Who actually does the inspection
 
-The physical assessment of a pool barrier — checking height, the non-climbable zone, gate hardware, and every other element of the standard — is carried out by an independent, [BPC-registered inspector](/services/pool-barrier-inspection), engaged privately by the pool owner. This is true whether you book directly with an individual inspector or go through a booking service. Council isn't involved in the actual visit at all, and in the overwhelming majority of cases across Victoria, doesn't employ or dispatch inspectors for this purpose itself.
+The physical assessment of a pool barrier — checking height, the non-climbable zone, gate hardware, and every other element of the standard — is carried out by an independent, [BPC-registered inspector](/services/pool-barrier-inspection/), engaged privately by the pool owner. This is true whether you book directly with an individual inspector or go through a booking service. Council isn't involved in the actual visit at all, and in the overwhelming majority of cases across Victoria, doesn't employ or dispatch inspectors for this purpose itself.
 
-This is a genuinely different model from some other building compliance areas where a council building surveyor might be directly involved in sign-off. For pool barriers, the regulatory framework deliberately separates the two functions: council administers the register and enforces the requirement to hold a valid certificate, while a private, appropriately registered inspector does the actual technical assessment and issues the [Form 23 Certificate of Barrier Compliance](/services/form-23-certificate).
+This is a genuinely different model from some other building compliance areas where a council building surveyor might be directly involved in sign-off. For pool barriers, the regulatory framework deliberately separates the two functions: council administers the register and enforces the requirement to hold a valid certificate, while a private, appropriately registered inspector does the actual technical assessment and issues the [Form 23 Certificate of Barrier Compliance](/services/form-23-certificate/).
 
 ## Why this confusion causes real problems
 
@@ -50,7 +50,7 @@ None of these replace the need for a privately engaged, BPC-registered inspector
 
 ## What this means practically for you
 
-If you're due for your initial certification, or your four-year [re-inspection cycle](/services/re-inspection) is approaching, the action is on you, not council. You need to:
+If you're due for your initial certification, or your four-year [re-inspection cycle](/services/re-inspection/) is approaching, the action is on you, not council. You need to:
 
 1. Confirm your pool or spa is registered with your local council.
 2. Book an inspection with a BPC-registered inspector, either directly or through a booking service.

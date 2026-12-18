@@ -1,6 +1,7 @@
 ---
 import PhoneIcon from "../icons/PhoneIcon.astro";
 import MailIcon from "../icons/MailIcon.astro";
+import { COUNCILS } from "../data/councils";
 import { PHONE_NUMBER, PHONE_NUMBER_TEL, EMAIL, SITE_NAME, OPERATOR_NAME, ABN, SERVICES, SUBURBS, DISCLOSURE, SHOW_PHONE, SHOW_EMAIL } from "../config";
 
 const year = new Date().getFullYear();
@@ -53,6 +54,17 @@ const year = new Date().getFullYear();
           <li><a href={`/locations/${s.slug}/`} class="hover:text-white">{s.name}</a></li>
         ))}
         <li><a href="/locations/" class="text-accent-400 hover:text-accent-300 font-medium">View all areas &rarr;</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-navy-800">
+    <div class="mx-auto max-w-6xl px-4 py-6">
+      <p class="text-white font-semibold text-sm mb-2">Pool compliance by council</p>
+      <ul class="flex flex-wrap gap-x-4 gap-y-1.5 text-sm">
+        {COUNCILS.map((c) => (
+          <li><a href={`/councils/${c.slug}/`} class="hover:text-white">{c.short}</a></li>
+        ))}
       </ul>
     </div>
   </div>

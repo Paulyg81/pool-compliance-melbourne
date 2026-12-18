@@ -1,8 +1,8 @@
 ---
 name: "Croydon"
-region: "Yarra Ranges"
-council: "Yarra Ranges Council"
-councilRegisterName: "Yarra Ranges pool and spa register"
+region: "Maroondah"
+council: "Maroondah City Council"
+councilRegisterName: "Maroondah pool and spa register"
 postcode: "3136"
 metaTitle: "Pool Inspections Croydon | Form 23 Certificates"
 metaDescription: "BPC-registered pool barrier inspections in Croydon. Form 23 issued on pass. Get connected with a local inspector for a free, no-obligation quote."
@@ -14,9 +14,9 @@ Croydon sits right at the foothills of the Dandenong Ranges, and that position g
 
 An inspection checks fence and gate height (minimum 1200mm) across every section, gaps under and within the barrier, the non-climbable zone around its outer face, and whether every gate self-closes and self-latches reliably. In Croydon, retaining walls and split-level barrier sections get particular attention, since a barrier built to follow sloped terrain needs to maintain full compliant height and non-climbable clearance at every point along its run, not just where the ground happens to be level.
 
-## Registering your pool with Yarra Ranges Council
+## Registering your pool with Maroondah City Council
 
-Every pool and spa in Croydon needs to be listed on the Yarra Ranges pool and spa register. Given the suburb's larger, often irregularly shaped blocks, it's worth confirming registration details accurately reflect your property, particularly if the pool was custom-built by a specialist to suit sloped terrain rather than installed as a standard package. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
+Every pool and spa in Croydon needs to be listed on the Maroondah pool and spa register. Given the suburb's larger, often irregularly shaped blocks, it's worth confirming registration details accurately reflect your property, particularly if the pool was custom-built by a specialist to suit sloped terrain rather than installed as a standard package. Once registered and certified, your Form 23 is valid for four years, so note that date and book your next inspection well ahead of it.
 
 ## Common reasons Croydon barriers fail first inspection
 
@@ -24,7 +24,7 @@ The terrain-driven issues are the most common ones inspectors record in Croydon:
 
 ## Getting an inspection in Croydon
 
-Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Croydon, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Yarra Ranges Council. It's worth diarising your four-year renewal date at the same time.
+Getting a quote is free and there's no obligation. We connect you with an independent, BPC-registered pool safety inspector who covers Croydon, and they confirm pricing and a time directly with you. If your barrier passes, your inspector issues the Form 23 Certificate of Barrier Compliance. If it doesn't, you'll get a clear list of what to fix before a re-inspection. Once certified, you have 30 days to lodge the Form 23 with Maroondah City Council. It's worth diarising your four-year renewal date at the same time.
 
 ## Working with your existing landscaping, not against it
 

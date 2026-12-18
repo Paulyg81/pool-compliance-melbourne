@@ -9,4 +9,8 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   output: 'static',
+  build: {
+    // Inline the (small) site stylesheet so pages render without a blocking CSS request.
+    inlineStylesheets: 'always',
+  },
 });

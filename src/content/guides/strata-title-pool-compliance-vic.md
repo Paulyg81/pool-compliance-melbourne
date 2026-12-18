@@ -17,7 +17,7 @@ This is a distinct legal structure from a townhouse development where a pool mig
 
 ## The compliance obligation itself doesn't change
 
-Registration with the local council, a current [Form 23 Certificate of Barrier Compliance](/services/form-23-certificate), and the four-year re-inspection cycle apply to a strata pool exactly the same way they'd apply to a standalone backyard pool. There's no separate, lighter-touch standard for a shared amenity pool just because it serves many lots rather than one, and no exemption based on the complex being professionally managed. The barrier itself — height, self-closing and self-latching gates, the non-climbable zone — is assessed against the identical statewide standard a [pool barrier inspection](/services/pool-barrier-inspection) would apply anywhere else.
+Registration with the local council, a current [Form 23 Certificate of Barrier Compliance](/services/form-23-certificate/), and the four-year re-inspection cycle apply to a strata pool exactly the same way they'd apply to a standalone backyard pool. There's no separate, lighter-touch standard for a shared amenity pool just because it serves many lots rather than one, and no exemption based on the complex being professionally managed. The barrier itself — height, self-closing and self-latching gates, the non-climbable zone — is assessed against the identical statewide standard a [pool barrier inspection](/services/pool-barrier-inspection/) would apply anywhere else.
 
 ## Who actually arranges the inspection in practice
 
@@ -55,7 +55,7 @@ The inspection process for a strata pool doesn't look any different on the day. 
 
 ## If your strata pool fails inspection
 
-If the barrier doesn't pass on the first visit, the same [re-inspection](/services/re-inspection) process applies as it would for any other property, with the same guarantee terms. The committee or manager would typically need to arrange for the identified issue — a gate adjustment, a non-climbable zone item, a gap — to be fixed as a common-property works item before the follow-up visit, which can occasionally take slightly longer to arrange than it would on a privately owned property simply because of the extra step of authorising the repair work through the scheme's usual process.
+If the barrier doesn't pass on the first visit, the same [re-inspection](/services/re-inspection/) process applies as it would for any other property. The committee or manager would typically need to arrange for the identified issue — a gate adjustment, a non-climbable zone item, a gap — to be fixed as a common-property works item before the follow-up visit, which can occasionally take slightly longer to arrange than it would on a privately owned property simply because of the extra step of authorising the repair work through the scheme's usual process.
 
 ## The practical takeaway
 

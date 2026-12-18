@@ -75,8 +75,10 @@ export function articleSchema(opts: {
     description: opts.description,
     datePublished: opts.datePublished.toISOString(),
     dateModified: (opts.dateModified ?? opts.datePublished).toISOString(),
-    author: { "@type": "Organization", name: OPERATOR_NAME },
-    publisher: { "@type": "Organization", name: OPERATOR_NAME },
+    image: `${SITE_URL}/og-image.png`,
+    inLanguage: "en-AU",
+    author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    publisher: { "@id": `${SITE_URL}/#business` },
     mainEntityOfPage: opts.url,
   };
 }
